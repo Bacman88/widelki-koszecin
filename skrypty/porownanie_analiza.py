@@ -99,20 +99,47 @@ def miary(kursy):
                       przerwa=max(b - a for a, b in zip(g, g[1:])), godziny=len({x // 60 for x in o if 6 * 60 <= x < 20 * 60}))
     return out
 
+# Te same pociągi S8 stają w Rusinowicach i w Koszęcinie (5 min różnicy). Dla Rusinowic liczy się też przesiadka
+# na ten sam pociąg w Koszęcinie, jeśli bus wcześniej przejechał przez Rusinowice (i odwrotnie przy odwozie).
+WSPOLNE = {'Rusinowice': 'Koszęcin'}
 def przesiadki(kursy, dz):
     wizyty = collections.defaultdict(list)       # stacja → minuty, kiedy bus jest na przystanku przy stacji
+    dalej = collections.defaultdict(list)        # (stacja, druga) → (min. przy stacji, min. przy drugiej) w jednym kursie
     for k in kursy:
-        for n, lat, lon, m in k:
-            s = stacja(lat, lon)
+        st = [(stacja(lat, lon), m) for n, lat, lon, m in k]
+        for s, m in st:
             if s: wizyty[s].append(m)
+        for s, s2 in WSPOLNE.items():
+            for i, (a, m) in enumerate(st):
+                if a != s: continue
+                for b, m2 in st:
+                    if b == s2: dalej[s].append((m, m2))
     wyn = {}
     for s in STACJE:
-        odj = sorted({q[2] for x in POC[dz] for q in x['p'] if q[0] == s})
-        prz = sorted({q[1] for x in POC[dz] for q in x['p'] if q[0] == s})
         v = sorted(wizyty.get(s, []))
-        dow = sum(1 for t in odj if any(3 <= t - b <= 20 for b in v))
-        odw = sum(1 for t in prz if any(3 <= b - t <= 20 for b in v))
-        wyn[s] = dict(pociagi_odj=len(odj), z_dowozem=dow, pociagi_prz=len(prz), z_odwozem=odw)
+        s2 = WSPOLNE.get(s)
+        if not s2:
+            odj = sorted({q[2] for x in POC[dz] for q in x['p'] if q[0] == s})
+            prz = sorted({q[1] for x in POC[dz] for q in x['p'] if q[0] == s})
+            wyn[s] = dict(pociagi_odj=len(odj), z_dowozem=sum(1 for t in odj if any(3 <= t - b <= 20 for b in v)),
+                          pociagi_prz=len(prz), z_odwozem=sum(1 for t in prz if any(3 <= b - t <= 20 for b in v)))
+            continue
+        dow = odw = no = np_ = 0
+        for x in POC[dz]:
+            d = {q[0]: q for q in x['p']}
+            if s not in d: continue
+            t_prz, t_odj = d[s][1], d[s][2]
+            no += 1; np_ += 1
+            ok = any(3 <= t_odj - b <= 20 for b in v)
+            ok2 = any(3 <= b - t_prz <= 20 for b in v)
+            if s2 and s2 in d:
+                o2, p2 = d[s2][2], d[s2][1]
+                if o2 > t_odj:      # pociąg jedzie dalej do drugiej stacji: bus z Rusinowic dowozi tam
+                    ok = ok or any(m2 > m and 3 <= o2 - m2 <= 20 for m, m2 in dalej[s])
+                else:               # pociąg był wcześniej na drugiej stacji: wysiadka tam i bus do Rusinowic
+                    ok2 = ok2 or any(m > m2 and 3 <= m2 - p2 <= 20 for m, m2 in dalej[s])
+            dow += ok; odw += ok2
+        wyn[s] = dict(pociagi_odj=no, z_dowozem=dow, pociagi_prz=np_, z_odwozem=odw)
     return wyn
 
 def wkm(kursy):   # przybliżona długość kursów w linii prostej między przystankami (do porównania, nie do kosztów)
