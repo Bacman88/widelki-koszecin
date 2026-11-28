@@ -25,7 +25,7 @@ def build2(day,P,dem,LH=None):
         if k=='1' and day=='wd' and P and P[-1]==22: trips.append(trips_for('1',23)[1]+(False,))
         out[k]=trips
     return out
-VAR={'pelny':({'wd':list(range(6,23)),'sat':[8,10,12,14,16,18,20,22],'sun':[9,12,15,18,20,22]},{'wd':{'3':[10,20]},'sat':{'3':'all','4':'all','5':'all'},'sun':{'3':'all','4':'all','5':'all'}},{'wd':{'3':[6,7,8,10,12,14,15,16,18,20],'5':[6,7,8,10,12,14,15,16,17,18,20]},'sat':{'5':[8,10,12,14,16,18,20,22]}}),
+VAR={'pelny':({'wd':list(range(6,23)),'sat':[8,10,12,14,16,18,20,22],'sun':[9,12,15,18,20,22]},{'wd':{},'sat':{'3':'all','4':'all','5':'all'},'sun':{'3':'all','4':'all','5':'all'}},{'wd':{'3':list(range(6,22)),'5':[6,7,8,10,12,14,15,16,17,18,20]},'sat':{'5':[8,10,12,14,16,18,20,22]}}),
      'oszczedny':({'wd':[6,7,8,10,12,13,14,15,16,17,18,20,22],'sat':[8,10,12,14,16,18,20],'sun':[10,13,16,19]},{'wd':{'3':[18]},'sat':{'3':'all','4':'all'},'sun':{'3':'all','4':'all'}},{'wd':{'3':[6,7,8,12,14,16,18],'4':[6,7,8,10,12,14,15,16,17,18],'5':[6,7,8,12,14,15,16,18],'2':[7,8,13,14,15,16,17,18]}})}
 DH={frozenset(('Koszęcin Rynek','Kalety PKP')):22,frozenset(('Piłka','Łazy')):41}   # przejazd techniczny (min)
 def vehicles(trips,lay=3):
@@ -74,6 +74,24 @@ for d in ND:
             for tr in v['trips']:
                 t=tr[0];t[j]=t[r]-1;t[0]=t[r]-RET3
                 if jt is not None: t[jt]=t[0]+2
+# 28.11.2026 – linia 3, wariant B: z Koszęcina co godzinę; obieg (odjazd z Koszęcina PKP o :58 + powrót o :54 następnej godziny)
+# albo pełny do Lisowa, albo krótki do Cieszowej (przez Rzyce). Pełne: rano, w szczycie szkolnym i co 2 h; pierwszy kurs z Lisowa 5:28.
+L3_PELNE = {6, 7, 9, 11, 13, 14, 15, 17, 19}   # H obiegu = godzina z trips_for (odjazd z Koszęcina o H-1:58, powrót z H+1)
+for name, v in list(tt['3']['wd'].items()):
+    st = v['stops']; c = st.index('Cieszowa')
+    out_ = st[0] == 'Koszęcin PKP'
+    krotkie, pelne = [], []
+    for tr in v['trips']:
+        H = round((tr[0][0] + (2 if out_ else 32)) / 60)
+        Hob = H if out_ else H - 1            # do którego obiegu należy kurs
+        if (not out_ and H == 6) or Hob in L3_PELNE:
+            if not out_: tr[0] = [x + 1 for x in tr[0]]     # 1 min zapasu na zawrócenie w Lisowie (Lisów :28, Koszęcin PKP :55)
+            pelne.append(tr)
+        else: krotkie.append([tr[0][:c + 1], tr[1]] if out_ else [[x + 1 for x in tr[0][c:]], tr[1]])
+    v['trips'] = pelne
+    if krotkie:
+        nst = st[:c + 1] if out_ else st[c:]
+        tt['3']['wd'][nst[0] + ' → ' + nst[-1]] = {**{k: x for k, x in v.items() if k not in ('stops', 'trips')}, 'stops': nst, 'trips': krotkie}
 # Linia 4 w stronę Łaz czeka na Koszęcin PKP do :13 (zamiast odjazdu :07), żeby łapać pociągi przyjeżdżające o :04–:10
 POSTOJ_KOSP_L4 = int(os.environ.get('POSTOJ_KOSP_L4', 4))   # do :11 (po dodaniu przystanków 25.11.2026 – zapas na zawrócenie w Łazach)
 for d in ND:
@@ -138,7 +156,8 @@ for dz in ('wd', 'sat', 'sun'):
     for name, v in tt[ln][dz].items():
         v['trips'] = [tr for tr in v['trips'] if tr[0][0] < 20*60+30]
 # linia 5: przesunięcie kursów (L5_SA – z Lublińca do Koszęcina, L5_SB – z Koszęcina do Lublińca), np. dłuższy postój na Koszęcinie PKP
-_sA=int(os.environ.get('L5_SA',0)); _sB=int(os.environ.get('L5_SB',8))
+_sA=int(os.environ.get('L5_SA',0))
+_sB=int(os.environ.get('L5_SB',3))   # 28.11.2026: 8 → 3 – objazd przez Rzyce Centrum (+5 min) zjada część postoju na Koszęcin PKP (:54–:01); Lubliniec nadal :55, 2 busy
 for dz in ND:
     for name, v in tt['5'][dz].items():
         s_=_sA if v['stops'][0]=='Lubliniec PKP' else _sB
@@ -169,9 +188,12 @@ _BASE=json.load(open('out/rozklad_base.json'));_S={};_tot=0;_fl=0
 for k in tt:
     row={};kmr=0;km=_BASE[k]['km'][-1]
     for d in ND:
-        tr=[(None,v['stops'],t[0],km,t[1]) for v in tt[k][d].values() for t in v['trips']]
+        def _km(stops, _n=_BASE[k]['names'], _c=_BASE[k]['km'], _full=km):
+            a, b = stops[0].split(' (')[0], stops[-1].split(' (')[0]
+            return abs(_c[_n.index(b)] - _c[_n.index(a)]) if a in _n and b in _n and a != b else _full
+        tr=[(None,v['stops'],t[0],_km(v['stops']),t[1]) for v in tt[k][d].values() for t in v['trips']]
         fx=[x for x in tr if not x[4]];dm=[x for x in tr if x[4]]
-        kd=km*(len(fx)+0.5*len(dm));row[d]={'kursy':len(fx),'zam':len(dm),'km':round(kd,1),'bus':vehicles(tr,lay=3)};kmr+=kd*ND[d]
+        kd=sum(x[3] for x in fx)+0.5*sum(x[3] for x in dm);row[d]={'kursy':len(fx),'zam':len(dm),'km':round(kd,1),'bus':vehicles(tr,lay=3)};kmr+=kd*ND[d]
     row['km_rok']=round(kmr);_S[k]=row;_tot+=kmr;_fl+=row['wd']['bus']
 res['pelny']=[_S,round(_tot),_fl]
 print('pelny (po poprawkach)',round(_tot),_fl,{k:(x['km_rok'],x['wd']['bus'],x['wd']['kursy']) for k,x in _S.items()})
