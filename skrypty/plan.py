@@ -214,6 +214,17 @@ for dz, (zP, zL) in L1_WE.items():
         v['trips'] = [[[x - base[0] + H * 60 + 33 for x in base], False] for H in godz]
 for name, v in tt['2']['sun'].items():
     v['trips'] = [[t, True] for t, z in v['trips']]
+# 29.11.2026: linia 4 – dwa dodatkowe kursy pod pociągi w Strzebiniu (S82 do Tarnowskich Gór 7:25, powroty 14:37 i 14:49)
+# i powrót do Koszęcina; robi je szczytowy bus linii 2, który stoi na Rynku 6:49–16:03 (dojazd do Łazów ok. 15 min, ok. 10 km).
+L4_EXTRA_Z = [7*60+5, 15*60+5]      # odjazd z Łazów
+L4_EXTRA_DO = [14*60+34]            # odjazd z Koszęcina Rynku
+L4_EXTRA = set()
+for name, v in tt['4']['wd'].items():
+    base = v['trips'][0][0]
+    starts = L4_EXTRA_Z if v['stops'][0] == 'Łazy' else L4_EXTRA_DO
+    for t0 in starts:
+        v['trips'].append([[x - base[0] + t0 for x in base], False]); L4_EXTRA.add((v['stops'][0], t0))
+    v['trips'].sort(key=lambda x: x[0][0])
 # zestawienie wariantu pełnego po poprawkach (kursy, km, busy) – z gotowego rozkładu
 _BASE=json.load(open('out/rozklad_base.json'));_S={};_tot=0;_fl=0
 for k in tt:
@@ -224,7 +235,10 @@ for k in tt:
             return abs(_c[_n.index(b)] - _c[_n.index(a)]) if a in _n and b in _n and a != b else _full
         tr=[(None,v['stops'],t[0],_km(v['stops']),t[1]) for v in tt[k][d].values() for t in v['trips']]
         fx=[x for x in tr if not x[4]];dm=[x for x in tr if x[4]]
-        kd=sum(x[3] for x in fx)+0.5*sum(x[3] for x in dm);row[d]={'kursy':len(fx),'zam':len(dm),'km':round(kd,1),'bus':vehicles(tr,lay=3)};kmr+=kd*ND[d]
+        kd=sum(x[3] for x in fx)+0.5*sum(x[3] for x in dm)
+        if k == '4' and d == 'wd': kd += 10   # dojazd busa linii 2 do Łazów na kurs 7:05
+        trb=[x for x in tr if not (k == '4' and d == 'wd' and (x[1][0], x[2][0]) in L4_EXTRA)]   # te kursy robi bus linii 2
+        row[d]={'kursy':len(fx),'zam':len(dm),'km':round(kd,1),'bus':vehicles(trb,lay=3)};kmr+=kd*ND[d]
     row['km_rok']=round(kmr);_S[k]=row;_tot+=kmr;_fl+=row['wd']['bus']
 res['pelny']=[_S,round(_tot),_fl]
 print('pelny (po poprawkach)',round(_tot),_fl,{k:(x['km_rok'],x['wd']['bus'],x['wd']['kursy']) for k,x in _S.items()})
