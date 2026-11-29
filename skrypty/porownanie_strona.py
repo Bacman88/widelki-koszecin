@@ -128,6 +128,7 @@ tresc = f'''<main>
 {"".join(wiersze)}
 </table></div>
 
+<p class="note"><b>Psary</b> leżą w gminie Woźniki: dziś przejeżdżają przez nie kursy GTV z Piasku, a w propozycji zatrzymują się tam tylko szkolne kursy linii 1 (Psary Główna); pozostałe dojazdy do Psar organizuje gmina Woźniki.</p>
 <p class="note"><b>Skąd dane.</b> Dziś: rozkład przewoźnika GTV z serwisu gtvbus.kiedyprzyjedzie.pl na 30.11.2026, wszystkie kursy przejeżdżające przez gminę Koszęcin – także linie, których organizatorem nie jest gmina, i krótkie kursy szkolne. Propozycja: rozkład dnia roboczego z tej strony, bez kursów na zamówienie. Liczby mogą się różnić od rozkładów na przystankach w dniach wolnych od nauki. Propozycja inicjatywy Widełki Koszęcin i mieszkańców – <b>to nie jest obowiązujący rozkład jazdy</b>.</p>
 '''
 os.makedirs(P('strona/porownanie'), exist_ok=True)
