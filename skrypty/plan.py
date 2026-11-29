@@ -183,6 +183,28 @@ for name, v in list(tt['1']['wd'].items()):
         nst = ['Piasek', 'Psary Główna'] + st[i:]
         ntr = [[[t[0][i] - 7, t[0][i] - 4] + t[0][i:], t[1]] for t in wyb]
         tt['1']['wd'][name + ' (przez Psary)'] = {**{k: x for k, x in v.items() if k not in ('stops', 'trips')}, 'stops': nst, 'trips': ntr}
+# 29.11.2026: linia 1 w szczytach dni roboczych co pół godziny – dodatkowe kursy w połowie taktu
+# (z Piasku :03 → Rynek :23 → Lubliniec :52, z Lublińca :03 → Rynek :30 → Piasek :50); drugi i trzeci bus tylko w szczytach.
+L1_SZ_P = [6, 7, 13, 14, 15]         # godziny odjazdu z Piasku (:03)
+L1_SZ_L = [6, 7, 8, 14, 15, 16]      # godziny odjazdu z Lublińca PKP (:03)
+if os.environ.get('L1_SZCZYT', '1') == '1':
+    for name, v in tt['1']['wd'].items():
+        if '(przez Psary)' in name: continue
+        st = v['stops']; base = sorted(v['trips'], key=lambda x: x[0][0])[0][0]
+        godz = L1_SZ_P if st[0] == 'Piasek' else L1_SZ_L
+        v['trips'] = sorted(v['trips'] + [[[x - base[0] + H * 60 + 3 for x in base], False] for H in godz], key=lambda x: x[0][0])
+# 29.11.2026: weekend – linia 1 jednym busem (wahadło: z Piasku o :33, godzinę później z Lublińca o :33).
+# Sobota: z Piasku 7:33–21:33 co 2 h, z Lublińca 8:33–22:33 co 2 h. Niedziela: 5 kursów w każdą stronę, bez rana;
+# linia 2 w niedzielę tylko na zamówienie.
+L1_WE = {'sat': ([7, 9, 11, 13, 15, 17, 19, 21], [8, 10, 12, 14, 16, 18, 20, 22]),
+         'sun': ([10, 13, 16, 18, 20], [11, 14, 17, 19, 21])}
+for dz, (zP, zL) in L1_WE.items():
+    for name, v in tt['1'][dz].items():
+        if not v['trips']: continue
+        base = v['trips'][0][0]; godz = zP if v['stops'][0] == 'Piasek' else zL
+        v['trips'] = [[[x - base[0] + H * 60 + 33 for x in base], False] for H in godz]
+for name, v in tt['2']['sun'].items():
+    v['trips'] = [[t, True] for t, z in v['trips']]
 # zestawienie wariantu pełnego po poprawkach (kursy, km, busy) – z gotowego rozkładu
 _BASE=json.load(open('out/rozklad_base.json'));_S={};_tot=0;_fl=0
 for k in tt:

@@ -69,7 +69,6 @@
   <vehicle id="L1_Piasek_00_333" type="bus" depart="19920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="19980" parking="true"/>
-    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="20640" parking="true"/>
@@ -106,6 +105,7 @@
     <stop busStop="kosr_-271#3" duration="20" until="21780" parking="true"/>
     <stop busStop="rzy_-1847#7" duration="10"/>
     <stop busStop="cie_741#1" duration="10"/>
+    <stop busStop="cien_-1847#1" duration="6"/>
     <stop busStop="dol_-2670#0" duration="10"/>
     <stop busStop="moc_-2222" duration="10"/>
     <stop busStop="chw_-2360" duration="10"/>
@@ -125,7 +125,6 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
-    <stop busStop="irk_2206" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="24540" parking="true"/>
@@ -141,13 +140,53 @@
     <stop busStop="kosr_-271#3" duration="20" until="21960" parking="true"/>
     <stop busStop="kosll_-835" duration="10"/>
     <stop busStop="rzyc_-2193" duration="10"/>
-    <stop busStop="irk_-2193" duration="6"/>
     <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="rus_2390" duration="10"/>
     <stop busStop="rusp_293#1" duration="10"/>
     <stop busStop="pil_-727#0" duration="20" until="23520" parking="true"/>
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
+    <stop busStop="sadsk_-988#14" duration="10"/>
+    <stop busStop="sadsz_-988#10" duration="10"/>
+    <stop busStop="sad_-988#6" duration="10"/>
+    <stop busStop="sadk_-988#0" duration="10"/>
+    <stop busStop="lubp1_-275#11" duration="10"/>
+    <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_LubliniecPK_01_363" type="bus" depart="21720" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="21780" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="23400" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="24120" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="psk_3555#3" duration="6"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_Piasek_01_363" type="bus" depart="21720" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
+    <stop busStop="pia_-3533#1" duration="20" until="21780" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
+    <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="bukz_-3555#0" duration="6"/>
+    <stop busStop="strd_-2875#8" duration="10"/>
+    <stop busStop="str_-2875#2" duration="20" until="22440" parking="true"/>
+    <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="prad_-700" duration="6"/>
+    <stop busStop="kosl_357#0" duration="10"/>
+    <stop busStop="kosr_-271#3" duration="20" until="22980" parking="true"/>
+    <stop busStop="kosll_-835" duration="10"/>
+    <stop busStop="irk_-2193" duration="6"/>
+    <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="sadsk_-988#14" duration="10"/>
     <stop busStop="sadsz_-988#10" duration="10"/>
     <stop busStop="sad_-988#6" duration="10"/>
@@ -205,7 +244,6 @@
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="25200" parking="true"/>
     <stop busStop="kosl_-357#1" duration="10"/>
-    <stop busStop="prad_700" duration="6"/>
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="25920" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
@@ -213,16 +251,13 @@
     <stop busStop="psy_-3502" duration="10"/>
     <stop busStop="pia_-3546#0" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_01_393" type="bus" depart="23520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_02_393" type="bus" depart="23520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="23580" parking="true"/>
-    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
-    <stop busStop="bukz_-3555#0" duration="6"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="24240" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
-    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kosr_-271#3" duration="20" until="24780" parking="true"/>
     <stop busStop="kosll_-835" duration="10"/>
@@ -241,6 +276,7 @@
     <stop busStop="strs_-2947#3" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="24060" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" until="24840" parking="true"/>
@@ -269,7 +305,6 @@
     <stop busStop="kosr_-271#3" duration="20" until="25380" parking="true"/>
     <stop busStop="rzy_-1847#7" duration="10"/>
     <stop busStop="cie_741#1" duration="10"/>
-    <stop busStop="cien_-1847#1" duration="6"/>
     <stop busStop="dol_-2670#0" duration="10"/>
     <stop busStop="moc_-2222" duration="10"/>
     <stop busStop="chw_-2360" duration="10"/>
@@ -289,6 +324,7 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="irk_2206" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="28140" parking="true"/>
@@ -310,6 +346,44 @@
     <stop busStop="pil_-727#0" duration="20" until="27120" parking="true"/>
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
+    <stop busStop="sadsk_-988#14" duration="10"/>
+    <stop busStop="sadsz_-988#10" duration="10"/>
+    <stop busStop="sad_-988#6" duration="10"/>
+    <stop busStop="sadk_-988#0" duration="10"/>
+    <stop busStop="lubp1_-275#11" duration="10"/>
+    <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_LubliniecPK_02_423" type="bus" depart="25320" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="25380" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="27000" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="27720" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_Piasek_03_423" type="bus" depart="25320" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
+    <stop busStop="pia_-3533#1" duration="20" until="25380" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
+    <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="strd_-2875#8" duration="10"/>
+    <stop busStop="str_-2875#2" duration="20" until="26040" parking="true"/>
+    <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="kosl_357#0" duration="10"/>
+    <stop busStop="kosr_-271#3" duration="20" until="26580" parking="true"/>
+    <stop busStop="kosll_-835" duration="10"/>
+    <stop busStop="irk_-2193" duration="6"/>
+    <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="sadsk_-988#14" duration="10"/>
     <stop busStop="sadsz_-988#10" duration="10"/>
     <stop busStop="sad_-988#6" duration="10"/>
@@ -367,7 +441,6 @@
     <stop busStop="sadsz_988#9" duration="10"/>
     <stop busStop="sadsk_988#13" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
-    <stop busStop="wiel_2209#3" duration="6"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="28800" parking="true"/>
     <stop busStop="kosl_-357#1" duration="10"/>
@@ -379,11 +452,10 @@
     <stop busStop="psy_-3502" duration="10"/>
     <stop busStop="pia_-3546#0" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_02_453" type="bus" depart="27120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_04_453" type="bus" depart="27120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="27180" parking="true"/>
     <stop busStop="buk_-3555#2" duration="10"/>
-    <stop busStop="bukz_-3555#0" duration="6"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="27840" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
@@ -441,6 +513,24 @@
     <stop busStop="lubp1_-275#11" duration="10"/>
     <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
   </vehicle>
+  <vehicle id="L1_LubliniecPK_03_483" type="bus" depart="28920" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="28980" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="30600" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="31320" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
   <vehicle id="L4_KoszęcinRyn_02_483" type="bus" depart="28920" line="4" color="212,71,58" departLane="best" departPos="0">
     <route edges="271#5 701#0 701#1 701#2 2388 2819 2179#1 2179#2 2179#4 2179#5 2180#0 2180#1 2180#2 2394 2405 323 -2181#2 -2181#1 -2181#0 -2179#5 -2179#4 -2179#2 -2179#1 -2179#0 -2178 -701#2 -701#1 -701#0 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2946#0 2946#1 2946#2 2946#3 2947#3 2936#0 2936#1 2936#2 2936#3 2936#4 2936#5 2936#6 2936#7 3163 3114 3164 3162"/>
     <stop busStop="kosr_271#5" duration="20" until="28980" parking="true"/>
@@ -454,7 +544,7 @@
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_01_513" type="bus" depart="30720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_04_513" type="bus" depart="30720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="30780" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -472,10 +562,9 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_03_513" type="bus" depart="30720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_05_513" type="bus" depart="30720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="30780" parking="true"/>
-    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="31440" parking="true"/>
@@ -554,6 +643,7 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="wiel_2209#3" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="35340" parking="true"/>
@@ -601,7 +691,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_02_573" type="bus" depart="34320" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_05_573" type="bus" depart="34320" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="34380" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -619,7 +709,7 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_04_573" type="bus" depart="34320" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_06_573" type="bus" depart="34320" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="34380" parking="true"/>
     <stop busStop="psk_-3555#3" duration="6"/>
@@ -694,7 +784,7 @@
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_03_633" type="bus" depart="37920" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_06_633" type="bus" depart="37920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="37980" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -712,7 +802,7 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_05_633" type="bus" depart="37920" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_07_633" type="bus" depart="37920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="37980" parking="true"/>
     <stop busStop="buk_-3555#2" duration="10"/>
@@ -760,6 +850,7 @@
     <stop busStop="strs_-2947#3" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="39360" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" until="40140" parking="true"/>
@@ -793,7 +884,6 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
-    <stop busStop="wiel_2209#3" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="42540" parking="true"/>
@@ -841,7 +931,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_04_693" type="bus" depart="41520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_07_693" type="bus" depart="41520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="41580" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -859,7 +949,7 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_06_693" type="bus" depart="41520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_08_693" type="bus" depart="41520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="41580" parking="true"/>
     <stop busStop="psk_-3555#3" duration="6"/>
@@ -867,6 +957,7 @@
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="42240" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kosr_-271#3" duration="20" until="42780" parking="true"/>
     <stop busStop="kosll_-835" duration="10"/>
@@ -885,7 +976,6 @@
     <stop busStop="strs_-2947#3" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="42960" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
-    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" until="43740" parking="true"/>
@@ -929,14 +1019,13 @@
     <stop busStop="kosp_2405" duration="20" until="44760" parking="true"/>
     <stop busStop="kost_-2181#2" duration="10"/>
     <stop busStop="kosl_-357#1" duration="10"/>
-    <stop busStop="prad_700" duration="6"/>
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="45540" parking="true"/>
     <stop busStop="strs_2946#3" duration="10"/>
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_05_753" type="bus" depart="45120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_08_753" type="bus" depart="45120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="45180" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -952,21 +1041,18 @@
     <stop busStop="str_2875#2" duration="20" until="47520" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
     <stop busStop="buk_3555#1" duration="10"/>
-    <stop busStop="psk_3555#3" duration="6"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_07_753" type="bus" depart="45120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_09_753" type="bus" depart="45120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="45180" parking="true"/>
     <stop busStop="buk_-3555#2" duration="10"/>
-    <stop busStop="bukz_-3555#0" duration="6"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="45840" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kosr_-271#3" duration="20" until="46380" parking="true"/>
     <stop busStop="kosll_-835" duration="10"/>
-    <stop busStop="wiel_-564" duration="6"/>
     <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="sadsk_-988#14" duration="10"/>
     <stop busStop="sadsz_-988#10" duration="10"/>
@@ -1032,6 +1118,24 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
+  <vehicle id="L1_Piasek_10_783" type="bus" depart="46920" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
+    <stop busStop="pia_-3533#1" duration="20" until="46980" parking="true"/>
+    <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="strd_-2875#8" duration="10"/>
+    <stop busStop="str_-2875#2" duration="20" until="47640" parking="true"/>
+    <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="kosl_357#0" duration="10"/>
+    <stop busStop="kosr_-271#3" duration="20" until="48180" parking="true"/>
+    <stop busStop="kosll_-835" duration="10"/>
+    <stop busStop="wie_-533#2" duration="10"/>
+    <stop busStop="sadsk_-988#14" duration="10"/>
+    <stop busStop="sadsz_-988#10" duration="10"/>
+    <stop busStop="sad_-988#6" duration="10"/>
+    <stop busStop="sadk_-988#0" duration="10"/>
+    <stop busStop="lubp1_-275#11" duration="10"/>
+    <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
+  </vehicle>
   <vehicle id="L2_KaletyPKP_04_802" type="bus" depart="48060" line="2" color="31,111,214" departLane="best" departPos="0">
     <route edges="3401 -3321 -3441#0 -3280#1 -3280#0 -3312 -3271#1 -3271#0 -3319 -3418 -3399#1 -3399#0 -3457#1 -3284 -3377#0 -3363#2 3466#1 3316 -3363#0 -2189#1 -2189#0 -833 -872#0 -2185 -323 -1115 2405 323 -2181#2 -2181#1 -2181#0 -2179#5 -2179#4 -2179#2 -2179#1 -2179#0 -2178 -701#2 -701#1 -701#0 -271#5 -271#3 -271#2 -271#1 -271#0 -2177#2 -2177#1 -2177#0 -2008 2009 6#1 1079#0 1079#1 3159#0 3159#2 3158#0 3158#1 2959#0 2959#1 2959#2 2959#3 2985#0 -3184 3157#1 2878 -2995#1 -2995#0 3107 -2883#1 -2978#10 -2978#9"/>
     <stop busStop="kalp_3401" duration="20" until="48120" parking="true"/>
@@ -1059,7 +1163,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_06_813" type="bus" depart="48720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_09_813" type="bus" depart="48720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="48780" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1077,10 +1181,9 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_08_813" type="bus" depart="48720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_11_813" type="bus" depart="48720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="48780" parking="true"/>
-    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="49440" parking="true"/>
@@ -1117,7 +1220,6 @@
     <stop busStop="kosr_-271#3" duration="20" until="50580" parking="true"/>
     <stop busStop="rzy_-1847#7" duration="10"/>
     <stop busStop="cie_741#1" duration="10"/>
-    <stop busStop="cien_-1847#1" duration="6"/>
     <stop busStop="dol_-2670#0" duration="10"/>
     <stop busStop="moc_-2222" duration="10"/>
     <stop busStop="chw_-2360" duration="10"/>
@@ -1158,6 +1260,43 @@
     <stop busStop="pil_-727#0" duration="20" until="52320" parking="true"/>
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
+    <stop busStop="sadsk_-988#14" duration="10"/>
+    <stop busStop="sadsz_-988#10" duration="10"/>
+    <stop busStop="sad_-988#6" duration="10"/>
+    <stop busStop="sadk_-988#0" duration="10"/>
+    <stop busStop="lubp1_-275#11" duration="10"/>
+    <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_LubliniecPK_10_843" type="bus" depart="50520" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="50580" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="52200" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="52920" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_Piasek_12_843" type="bus" depart="50520" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
+    <stop busStop="pia_-3533#1" duration="20" until="50580" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
+    <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="strd_-2875#8" duration="10"/>
+    <stop busStop="str_-2875#2" duration="20" until="51240" parking="true"/>
+    <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="kosl_357#0" duration="10"/>
+    <stop busStop="kosr_-271#3" duration="20" until="51780" parking="true"/>
+    <stop busStop="kosll_-835" duration="10"/>
+    <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="sadsk_-988#14" duration="10"/>
     <stop busStop="sadsz_-988#10" duration="10"/>
     <stop busStop="sad_-988#6" duration="10"/>
@@ -1210,7 +1349,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_07_873" type="bus" depart="52320" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_11_873" type="bus" depart="52320" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="52380" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1225,6 +1364,7 @@
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="54720" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="bukz_3569" duration="6"/>
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
@@ -1282,6 +1422,7 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="wiel_2209#3" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="56940" parking="true"/>
@@ -1303,6 +1444,42 @@
     <stop busStop="pil_-727#0" duration="20" until="55920" parking="true"/>
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
+    <stop busStop="sadsk_-988#14" duration="10"/>
+    <stop busStop="sadsz_-988#10" duration="10"/>
+    <stop busStop="sad_-988#6" duration="10"/>
+    <stop busStop="sadk_-988#0" duration="10"/>
+    <stop busStop="lubp1_-275#11" duration="10"/>
+    <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_LubliniecPK_12_903" type="bus" depart="54120" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="54180" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="55800" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="56520" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
+  <vehicle id="L1_Piasek_13_903" type="bus" depart="54120" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
+    <stop busStop="pia_-3533#1" duration="20" until="54180" parking="true"/>
+    <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="strd_-2875#8" duration="10"/>
+    <stop busStop="str_-2875#2" duration="20" until="54840" parking="true"/>
+    <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="kosl_357#0" duration="10"/>
+    <stop busStop="kosr_-271#3" duration="20" until="55380" parking="true"/>
+    <stop busStop="kosll_-835" duration="10"/>
+    <stop busStop="wie_-533#2" duration="10"/>
     <stop busStop="sadsk_-988#14" duration="10"/>
     <stop busStop="sadsz_-988#10" duration="10"/>
     <stop busStop="sad_-988#6" duration="10"/>
@@ -1369,7 +1546,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_08_933" type="bus" depart="55920" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_13_933" type="bus" depart="55920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="55980" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1378,6 +1555,7 @@
     <stop busStop="sadsz_988#9" duration="10"/>
     <stop busStop="sadsk_988#13" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="irk_2206" duration="6"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="57600" parking="true"/>
     <stop busStop="kosl_-357#1" duration="10"/>
@@ -1451,6 +1629,24 @@
     <stop busStop="lubp1_-275#11" duration="10"/>
     <stop busStop="lubpkp_-572#1" duration="20" parking="true"/>
   </vehicle>
+  <vehicle id="L1_LubliniecPK_14_963" type="bus" depart="57720" line="1" color="0,112,79" departLane="best" departPos="0">
+    <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
+    <stop busStop="lubpkp_572#1" duration="20" until="57780" parking="true"/>
+    <stop busStop="lubp1_275#10" duration="10"/>
+    <stop busStop="sadk_988#0" duration="10"/>
+    <stop busStop="sad_988#6" duration="10"/>
+    <stop busStop="sadsz_988#9" duration="10"/>
+    <stop busStop="sadsk_988#13" duration="10"/>
+    <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="kosll_835" duration="10"/>
+    <stop busStop="kosr_271#5" duration="20" until="59400" parking="true"/>
+    <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="strb_703#0" duration="10"/>
+    <stop busStop="str_2875#2" duration="20" until="60120" parking="true"/>
+    <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="buk_3555#1" duration="10"/>
+    <stop busStop="pia_3533#1" duration="20" parking="true"/>
+  </vehicle>
   <vehicle id="L2_KoszęcinRyn_00_963" type="bus" depart="57720" line="2" color="31,111,214" departLane="best" departPos="0">
     <route edges="271#5 701#0 701#1 701#2 2388 2819 2179#1 2179#2 2179#4 2179#5 2181#0 2181#1 2181#2 -323 -1115 2405 323 704 838 872#1 2188 2189#1 3363#0 -3316 -3466#1 3363#2 3363#3 3284 3457#1 3399#0 3399#1 3399#2 3319 3438 3271#1 3442 3280#0 3280#1 3280#2 3401"/>
     <stop busStop="kosr_271#5" duration="20" until="57780" parking="true"/>
@@ -1476,7 +1672,7 @@
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_09_993" type="bus" depart="59520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_15_993" type="bus" depart="59520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="59580" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1485,16 +1681,18 @@
     <stop busStop="sadsz_988#9" duration="10"/>
     <stop busStop="sadsk_988#13" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
+    <stop busStop="wiel_2209#3" duration="6"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="61200" parking="true"/>
     <stop busStop="kosl_-357#1" duration="10"/>
+    <stop busStop="prad_700" duration="6"/>
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="61920" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_09_993" type="bus" depart="59520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_14_993" type="bus" depart="59520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="59580" parking="true"/>
     <stop busStop="buk_-3555#2" duration="10"/>
@@ -1519,6 +1717,7 @@
     <stop busStop="strs_-2947#3" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="60060" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
+    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" until="60840" parking="true"/>
@@ -1575,7 +1774,6 @@
     <stop busStop="rusp_-293#1" duration="10"/>
     <stop busStop="rus_-2390" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
-    <stop busStop="irk_2206" duration="6"/>
     <stop busStop="rzyc_2206" duration="10"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="64140" parking="true"/>
@@ -1637,6 +1835,7 @@
     <stop busStop="chw_14#5" duration="10"/>
     <stop busStop="moc_2754#1" duration="10"/>
     <stop busStop="dol_2754#1" duration="10"/>
+    <stop busStop="cien_2755" duration="6"/>
     <stop busStop="cie_-739#4" duration="10"/>
     <stop busStop="rzy_1847#7" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="64200" parking="true"/>
@@ -1644,7 +1843,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_10_1053" type="bus" depart="63120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_16_1053" type="bus" depart="63120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="63180" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1659,14 +1858,16 @@
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="65520" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
+    <stop busStop="bukz_3569" duration="6"/>
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_10_1053" type="bus" depart="63120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_15_1053" type="bus" depart="63120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="63180" parking="true"/>
     <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
+    <stop busStop="bukz_-3555#0" duration="6"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="63840" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
@@ -1737,7 +1938,7 @@
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_11_1113" type="bus" depart="66720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_17_1113" type="bus" depart="66720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="66780" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1756,12 +1957,10 @@
     <stop busStop="psk_3555#3" duration="6"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_11_1113" type="bus" depart="66720" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_16_1113" type="bus" depart="66720" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="66780" parking="true"/>
-    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
-    <stop busStop="bukz_-3555#0" duration="6"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="67440" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
@@ -1820,7 +2019,6 @@
     <stop busStop="kosr_-271#3" duration="20" until="68580" parking="true"/>
     <stop busStop="rzy_-1847#7" duration="10"/>
     <stop busStop="cie_741#1" duration="10"/>
-    <stop busStop="cien_-1847#1" duration="6"/>
     <stop busStop="dol_-2670#0" duration="10"/>
     <stop busStop="moc_-2222" duration="10"/>
     <stop busStop="chw_-2360" duration="10"/>
@@ -1880,6 +2078,7 @@
     <stop busStop="chw_14#5" duration="10"/>
     <stop busStop="moc_2754#1" duration="10"/>
     <stop busStop="dol_2754#1" duration="10"/>
+    <stop busStop="cien_2755" duration="6"/>
     <stop busStop="cie_-739#4" duration="10"/>
     <stop busStop="rzy_1847#7" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="71400" parking="true"/>
@@ -1887,7 +2086,7 @@
     <stop busStop="kost_2181#1" duration="10"/>
     <stop busStop="kosp_-1115" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_12_1173" type="bus" depart="70320" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_18_1173" type="bus" depart="70320" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="70380" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1905,9 +2104,10 @@
     <stop busStop="buk_3555#1" duration="10"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_12_1173" type="bus" depart="70320" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_17_1173" type="bus" depart="70320" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="70380" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="71040" parking="true"/>
@@ -1979,7 +2179,7 @@
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_13_1233" type="bus" depart="73920" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_19_1233" type="bus" depart="73920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="73980" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -1988,7 +2188,6 @@
     <stop busStop="sadsz_988#9" duration="10"/>
     <stop busStop="sadsk_988#13" duration="10"/>
     <stop busStop="wie_533#2" duration="10"/>
-    <stop busStop="irk_2206" duration="6"/>
     <stop busStop="kosll_835" duration="10"/>
     <stop busStop="kosr_271#5" duration="20" until="75600" parking="true"/>
     <stop busStop="kosl_-357#1" duration="10"/>
@@ -1999,9 +2198,10 @@
     <stop busStop="psk_3555#3" duration="6"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_13_1233" type="bus" depart="73920" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_18_1233" type="bus" depart="73920" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="73980" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="74640" parking="true"/>
@@ -2089,7 +2289,7 @@
     <stop busStop="borp_2985#0" duration="10"/>
     <stop busStop="bor_-2978#9" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_14_1293" type="bus" depart="77520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_20_1293" type="bus" depart="77520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="77580" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -2108,14 +2308,14 @@
     <stop busStop="psk_3555#3" duration="6"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_Piasek_14_1293" type="bus" depart="77520" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_Piasek_19_1293" type="bus" depart="77520" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="3533#1 -3533#1 -3533#0 -3554 -3555#6 -3555#3 -3555#2 -3555#1 -3555#0 -3556 -2875#8 -2875#7 -2875#6 -2875#5 -2875#4 -2875#3 -2875#2 -2875#0 -2876 -703#5 -703#4 -703#3 -703#2 -703#1 -703#0 -700 -1687 -837 -702#0 2393#0 2393#1 2393#3 357#0 357#1 357#2 357#3 357#4 -271#5 -271#3 -271#2 -271#1 -271#0 -2674#1 -2674#0 -835 -2673 -2191#0 -2193 -2205 -564 -2209#2 -2209#1 -2209#0 -2219 -2217 -533#3 -533#2 -533#1 -533#0 -565 -988#14 -988#13 -988#12 -988#11 -988#10 -988#9 -988#8 -988#7 -988#6 -988#5 -988#4 -988#3 -988#2 -988#1 -988#0 -79#1 -79#0 -1645 -1624#10 -1624#9 -1624#5 -1624#4 -1624#3 -1624#2 -1624#1 -1624#0 -1652 -275#15 -275#14 -275#13 -275#12 -275#11 -275#10 -275#9 -275#8 -275#7 -275#6 -275#5 -275#4 -275#3 -275#2 -275#1 -275#0 -2145#3 -1636 -572#3 -572#2 -572#1"/>
     <stop busStop="pia_-3533#1" duration="20" until="77580" parking="true"/>
+    <stop busStop="psk_-3555#3" duration="6"/>
     <stop busStop="buk_-3555#2" duration="10"/>
     <stop busStop="strd_-2875#8" duration="10"/>
     <stop busStop="str_-2875#2" duration="20" until="78240" parking="true"/>
     <stop busStop="strb_-703#0" duration="10"/>
-    <stop busStop="prad_-700" duration="6"/>
     <stop busStop="kosl_357#0" duration="10"/>
     <stop busStop="kosr_-271#3" duration="20" until="78780" parking="true"/>
     <stop busStop="kosll_-835" duration="10"/>
@@ -2148,14 +2348,13 @@
     <stop busStop="kosp_2405" duration="20" until="80760" parking="true"/>
     <stop busStop="kost_-2181#2" duration="10"/>
     <stop busStop="kosl_-357#1" duration="10"/>
-    <stop busStop="prad_700" duration="6"/>
     <stop busStop="strb_703#0" duration="10"/>
     <stop busStop="str_2875#2" duration="20" until="81540" parking="true"/>
     <stop busStop="strs_2946#3" duration="10"/>
     <stop busStop="strst_2936#7" duration="10"/>
     <stop busStop="laz_3162" duration="20" parking="true"/>
   </vehicle>
-  <vehicle id="L1_LubliniecPK_15_1353" type="bus" depart="81120" line="1" color="0,112,79" departLane="best" departPos="0">
+  <vehicle id="L1_LubliniecPK_21_1353" type="bus" depart="81120" line="1" color="0,112,79" departLane="best" departPos="0">
     <route edges="572#1 572#2 572#3 571 2145#3 2145#4 275#1 275#2 275#3 275#4 275#5 275#6 275#7 275#8 275#9 275#10 275#11 275#12 275#13 275#14 275#15 1625 1653 1624#1 1624#2 1624#3 1624#4 1624#5 1624#9 1624#10 1624#11 79#0 79#1 988#0 988#1 988#2 988#3 988#4 988#5 988#6 988#7 988#8 988#9 988#10 988#11 988#12 988#13 988#14 565 533#0 533#1 533#2 533#3 533#4 2218 2208#1 2209#1 2209#2 2209#3 1086 2206 2192 2191#1 835 2674#0 2674#1 271#0 271#1 271#2 271#3 271#5 -357#4 -357#3 -357#2 -357#1 -357#0 -2393#3 -2393#1 -2393#0 702#0 702#1 1067 700 703#0 703#1 703#2 703#3 703#4 703#5 703#6 2875#0 2875#2 2875#3 2875#4 2875#5 2875#6 2875#7 2875#8 3556 3569 3555#1 3555#2 3555#3 3555#6 3554 3533#0 3533#1"/>
     <stop busStop="lubpkp_572#1" duration="20" until="81180" parking="true"/>
     <stop busStop="lubp1_275#10" duration="10"/>
@@ -2171,7 +2370,6 @@
     <stop busStop="str_2875#2" duration="20" until="83520" parking="true"/>
     <stop busStop="strd_2875#8" duration="10"/>
     <stop busStop="buk_3555#1" duration="10"/>
-    <stop busStop="psk_3555#3" duration="6"/>
     <stop busStop="pia_3533#1" duration="20" parking="true"/>
   </vehicle>
 </routes>
