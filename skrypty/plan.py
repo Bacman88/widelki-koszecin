@@ -181,6 +181,12 @@ for name, v in tt['3']['wd'].items():
     if v['stops'][0] == 'Lisów PKP':
         for tr in v['trips']:
             if tr[0][0] == 5*60+28: tr[0] = [x - 32 for x in tr[0]]
+# 29.11.2026: pierwszy kurs linii 2 z Kalet 32 min wcześniej (4:50, Brusiek 5:03, Rynek 5:17) – przesiadka na linię 1
+# o 5:23 do Lublińca (5:52, praca od 6:00). Bus czeka potem w Boronowie na kurs powrotny 6:37 jak dotąd.
+for name, v in tt['2']['wd'].items():
+    if v['stops'][0] == 'Kalety PKP' and v['stops'][-1] == 'Boronów':
+        for tr in v['trips']:
+            if tr[0][0] == 5*60+22: tr[0] = [x - 32 for x in tr[0]]
 # 26.11.2026: linia 1 w dni nauki przez Psary (przystanek Psary Główna przy ul. Głównej, ok. 650 m do szkoły):
 # Płaszczymąka – DW905 Poznańska – Psary Główna – Powstańców – Strażacka – Piasek (+2,5 km, +5 min).
 # Rano kursy do Piasku (Psary ok. 7:23 i 8:23), po południu z Piasku 5 min wcześniej (Psary ok. 14:32 i 15:32).
