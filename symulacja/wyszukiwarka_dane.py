@@ -11,6 +11,7 @@ sys.path.insert(0, '../skrypty')
 plan = json.load(open('plan_kursow.json'))
 NAZWY = {k: v[2] for k, v in json.load(open('../out/data.json'))['stops'].items()}   # nazwy przystanków z tras (skrypty/build.py)
 NAZWY['psk'] = 'Płaszczymąka'
+NAZWY['strst'] = 'Strzebiń Stary'   # 29.11.2026: w wyszukiwarce najpierw „Strzebiń” (na liście obok innych przystanków Strzebinia)
 # miejscowość / gmina do podpowiedzi w polu wyszukiwania
 GDZIE = {'lubpkp': 'Lubliniec', 'kalp': 'Kalety', 'lisp': 'Lisów, gm. Herby', 'bru': 'gm. Koszęcin'}
 POSTOJ_RYNEK = 14 * 60
@@ -57,6 +58,7 @@ jazda = {}
 for k in dni['wd']:
     for a, b in zip(k['p'], k['p'][1:]): jazda.setdefault((k['l'], a[0], b[0]), b[1] - a[2])
 KOD = {v: k for k, v in NAZWY.items()}
+KOD['Stary Strzebiń'] = 'strst'
 rd = json.load(open('../out/rozklad_data.json'))['tt']
 for dz in ('sat', 'sun'):
     dni[dz] = []
