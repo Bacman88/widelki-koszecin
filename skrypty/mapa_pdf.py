@@ -16,7 +16,7 @@ LN={'1':('#00704f','Piasek – Płaszczymąka – Bukowiec – Strzebiń – Kos
 '3':('#c98a00','Lisów PKP – Chwostek – Mochała – Hadra – Cieszowa – Koszęcin Rynek – Koszęcin PKP','co 2 godziny, w szczytach szkolnych (rano 5–8, po południu 13–16) co godzinę; 1 bus',-1.4),
 '4':('#d4473a','Łazy – Stary Strzebiń – Strzebiń – Koszęcin PKP – Koszęcin Szkoła – Koszęcin Rynek','co godzinę, 1 bus; w szczytach w pulsie (przesiadka do Lublińca w Strzebiniu), poza szczytem 15 min później',2.4),
 '5':('#7c3aed','Koszęcin Rynek – Irki – Wierzbie – Rusinowice – Piłka – Sadów – Lubliniec PKP','co 2 h, w szczytach co godzinę; 1 bus, w szczytach 2; Piłka → Lubliniec 22 min',2.4)}
-LN['1P']=('#00704f','Linia 1 w dni nauki przez Psary: Płaszczymąka – Psary Główna – Piasek','kursy szkolne: rano Psary ok. 7:23 i 8:23, po południu ok. 14:31 i 15:31',2.2)
+LN['1P']=('#00704f','Linia 1 w dni nauki przez Psary: Płaszczymąka – Psary Główna – Piasek','w dni nauki: z Psar 6:01, 7:01, 14:31, 15:31; do Psar 7:23, 8:23, 15:53, 16:53',2.2)
 LN['4k']=('#d4473a','','',1.4)
 LN['4e']=LN['4'];LN['4r']=LN['4'][:3]+(-LN['4'][3],);LN['3r']=LN['3'][:3]+(-LN['3'][3],)
 DASH={'1P':(0,(3,2.2))}

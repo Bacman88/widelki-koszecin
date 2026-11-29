@@ -162,11 +162,21 @@ for dz in ND:
     for name, v in tt['5'][dz].items():
         s_=_sA if v['stops'][0]=='Lubliniec PKP' else _sB
         for tr in v['trips']: tr[0]=[x+s_ for x in tr[0]]
+# 29.11.2026: linia 1 w szczytach dni roboczych co pół godziny – dodatkowe kursy w połowie taktu
+# (z Piasku :03 → Rynek :23 → Lubliniec :52, z Lublińca :03 → Rynek :30 → Piasek :50); drugi i trzeci bus tylko w szczytach.
+L1_SZ_P = [6, 7, 13, 14, 15]         # godziny odjazdu z Piasku (:03)
+L1_SZ_L = [6, 7, 8, 14, 15, 16]      # godziny odjazdu z Lublińca PKP (:03)
+if os.environ.get('L1_SZCZYT', '1') == '1':
+    for name, v in tt['1']['wd'].items():
+        if '(przez Psary)' in name: continue
+        st = v['stops']; base = sorted(v['trips'], key=lambda x: x[0][0])[0][0]
+        godz = L1_SZ_P if st[0] == 'Piasek' else L1_SZ_L
+        v['trips'] = sorted(v['trips'] + [[[x - base[0] + H * 60 + 3 for x in base], False] for H in godz], key=lambda x: x[0][0])
 # 26.11.2026: linia 1 w dni nauki przez Psary (przystanek Psary Główna przy ul. Głównej, ok. 650 m do szkoły):
 # Płaszczymąka – DW905 Poznańska – Psary Główna – Powstańców – Strażacka – Piasek (+2,5 km, +5 min).
 # Rano kursy do Piasku (Psary ok. 7:23 i 8:23), po południu z Piasku 5 min wcześniej (Psary ok. 14:32 i 15:32).
-PSARY_DO = {6*60+33, 7*60+33}          # odjazd z Lublińca
-PSARY_Z = {14*60+33, 15*60+33}         # planowy odjazd z Piasku
+PSARY_DO = {6*60+33, 7*60+33, 15*60+3, 16*60+3}          # odjazd z Lublińca (29.11.2026: + kursy szczytowe 15:03 i 16:03 – powroty do Psar)
+PSARY_Z = {14*60+33, 15*60+33, 6*60+3, 7*60+3}         # planowy odjazd z Piasku (29.11.2026: + kursy szczytowe 6:03 i 7:03 – z Psar 5 min wcześniej)
 for name, v in list(tt['1']['wd'].items()):
     st = v['stops']
     if st[0] == 'Lubliniec PKP':
@@ -183,16 +193,6 @@ for name, v in list(tt['1']['wd'].items()):
         nst = ['Piasek', 'Psary Główna'] + st[i:]
         ntr = [[[t[0][i] - 7, t[0][i] - 4] + t[0][i:], t[1]] for t in wyb]
         tt['1']['wd'][name + ' (przez Psary)'] = {**{k: x for k, x in v.items() if k not in ('stops', 'trips')}, 'stops': nst, 'trips': ntr}
-# 29.11.2026: linia 1 w szczytach dni roboczych co pół godziny – dodatkowe kursy w połowie taktu
-# (z Piasku :03 → Rynek :23 → Lubliniec :52, z Lublińca :03 → Rynek :30 → Piasek :50); drugi i trzeci bus tylko w szczytach.
-L1_SZ_P = [6, 7, 13, 14, 15]         # godziny odjazdu z Piasku (:03)
-L1_SZ_L = [6, 7, 8, 14, 15, 16]      # godziny odjazdu z Lublińca PKP (:03)
-if os.environ.get('L1_SZCZYT', '1') == '1':
-    for name, v in tt['1']['wd'].items():
-        if '(przez Psary)' in name: continue
-        st = v['stops']; base = sorted(v['trips'], key=lambda x: x[0][0])[0][0]
-        godz = L1_SZ_P if st[0] == 'Piasek' else L1_SZ_L
-        v['trips'] = sorted(v['trips'] + [[[x - base[0] + H * 60 + 3 for x in base], False] for H in godz], key=lambda x: x[0][0])
 # 29.11.2026: weekend – linia 1 jednym busem (wahadło: z Piasku o :33, godzinę później z Lublińca o :33).
 # Sobota: z Piasku 7:33–21:33 co 2 h, z Lublińca 8:33–22:33 co 2 h. Niedziela: 5 kursów w każdą stronę, bez rana;
 # linia 2 w niedzielę tylko na zamówienie.
