@@ -107,7 +107,7 @@ tresc = f'''<main>
 
 <video class="vid poz" src="../symulacja/porownanie.mp4" poster="../symulacja/porownanie_kadr.jpg" controls muted playsinline preload="none"></video>
 <video class="vid pion" src="../symulacja/porownanie_pion.mp4" poster="../symulacja/porownanie_pion_kadr.jpg" controls muted playsinline preload="none"></video>
-<p class="op">Film z symulacji ruchu (5:00–21:30, 1 s filmu = 20 min): po lewej (na telefonie u góry) dzisiejsze kursy, po prawej (na dole) propozycja. Busy jadą po prawdziwych drogach, razem z samochodami i pociągami. <a href="../#jak-liczona">Jak liczona jest symulacja</a>.</p>
+<p class="op">Film z symulacji ruchu (4:30–21:30, 1 s filmu = 20 min): po lewej (na telefonie u góry) dzisiejsze kursy, po prawej (na dole) propozycja. Busy jadą po prawdziwych drogach, razem z samochodami i pociągami. <a href="../#jak-liczona">Jak liczona jest symulacja</a>.</p>
 
 <h2>W liczbach</h2>
 <div class="grid">

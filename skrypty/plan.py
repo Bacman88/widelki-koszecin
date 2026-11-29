@@ -164,14 +164,23 @@ for dz in ND:
         for tr in v['trips']: tr[0]=[x+s_ for x in tr[0]]
 # 29.11.2026: linia 1 w szczytach dni roboczych co pół godziny – dodatkowe kursy w połowie taktu
 # (z Piasku :03 → Rynek :23 → Lubliniec :52, z Lublińca :03 → Rynek :30 → Piasek :50); drugi i trzeci bus tylko w szczytach.
-L1_SZ_P = [6, 7, 13, 14, 15]         # godziny odjazdu z Piasku (:03)
+L1_SZ_P = [5, 6, 7, 13, 14, 15]      # godziny odjazdu z Piasku (:03); 29.11.2026: + 5:03 (Lubliniec 5:52, praca od 6:00)
+L1_RANO_P = [4*60+33]                # 29.11.2026: wczesny kurs z Piasku 4:33 (Lubliniec 5:22, praca od 5:30)
 L1_SZ_L = [6, 7, 8, 14, 15, 16]      # godziny odjazdu z Lublińca PKP (:03)
 if os.environ.get('L1_SZCZYT', '1') == '1':
     for name, v in tt['1']['wd'].items():
         if '(przez Psary)' in name: continue
         st = v['stops']; base = sorted(v['trips'], key=lambda x: x[0][0])[0][0]
         godz = L1_SZ_P if st[0] == 'Piasek' else L1_SZ_L
-        v['trips'] = sorted(v['trips'] + [[[x - base[0] + H * 60 + 3 for x in base], False] for H in godz], key=lambda x: x[0][0])
+        dod = [[[x - base[0] + H * 60 + 3 for x in base], False] for H in godz]
+        if st[0] == 'Piasek': dod += [[[x - base[0] + t0 for x in base], False] for t0 in L1_RANO_P]
+        v['trips'] = sorted(v['trips'] + dod, key=lambda x: x[0][0])
+# 29.11.2026: pierwszy kurs linii 3 z Lisowa 32 min wcześniej (4:56, Cieszowa 5:11, Rynek 5:18) – przesiadka na linię 1
+# o 5:23 do Lublińca (5:52, praca od 6:00). Bus wraca z Koszęcina PKP o 5:58 jak dotąd.
+for name, v in tt['3']['wd'].items():
+    if v['stops'][0] == 'Lisów PKP':
+        for tr in v['trips']:
+            if tr[0][0] == 5*60+28: tr[0] = [x - 32 for x in tr[0]]
 # 26.11.2026: linia 1 w dni nauki przez Psary (przystanek Psary Główna przy ul. Głównej, ok. 650 m do szkoły):
 # Płaszczymąka – DW905 Poznańska – Psary Główna – Powstańców – Strażacka – Piasek (+2,5 km, +5 min).
 # Rano kursy do Piasku (Psary ok. 7:23 i 8:23), po południu z Piasku 5 min wcześniej (Psary ok. 14:32 i 15:32).
