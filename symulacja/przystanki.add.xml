@@ -60,6 +60,7 @@
   <busStop id="psy_-3502" lane="-3502_0" startPos="0.0" endPos="12.0" name="Psary Główna" friendlyPos="true"/>
   <busStop id="psy_3536" lane="3536_0" startPos="1209.8" endPos="1221.8" name="Psary Główna" friendlyPos="true"/>
   <busStop id="rus_-2390" lane="-2390_0" startPos="0.0" endPos="12.0" name="Rusinowice PKP" friendlyPos="true"/>
+  <busStop id="rus_-286#3" lane="-286#3_0" startPos="34.9" endPos="46.9" name="Rusinowice PKP" friendlyPos="true"/>
   <busStop id="rus_2390" lane="2390_0" startPos="94.5" endPos="106.5" name="Rusinowice PKP" friendlyPos="true"/>
   <busStop id="rusp_-293#1" lane="-293#1_0" startPos="0.0" endPos="12.0" name="Rusinowice Straż" friendlyPos="true"/>
   <busStop id="rusp_293#1" lane="293#1_0" startPos="64.3" endPos="76.3" name="Rusinowice Straż" friendlyPos="true"/>
@@ -76,7 +77,9 @@
   <busStop id="sadsz_-988#10" lane="-988#10_0" startPos="204.5" endPos="216.5" name="Sadów Szkoła" friendlyPos="true"/>
   <busStop id="sadsz_988#9" lane="988#9_0" startPos="23.5" endPos="35.5" name="Sadów Szkoła" friendlyPos="true"/>
   <busStop id="str_-2875#2" lane="-2875#2_0" startPos="0.0" endPos="45.0" name="Strzebiń Centrum" friendlyPos="true" parkingLength="120"/>
+  <busStop id="str_-2875#4" lane="-2875#4_0" startPos="53.6" endPos="98.6" name="Strzebiń Centrum" friendlyPos="true" parkingLength="120"/>
   <busStop id="str_2875#2" lane="2875#2_0" startPos="116.7" endPos="161.7" name="Strzebiń Centrum" friendlyPos="true" parkingLength="120"/>
+  <busStop id="str_2875#4" lane="2875#4_0" startPos="0.0" endPos="45.0" name="Strzebiń Centrum" friendlyPos="true" parkingLength="120"/>
   <busStop id="strb_-703#0" lane="-703#0_0" startPos="174.5" endPos="186.5" name="Strzebiń Ligonia" friendlyPos="true"/>
   <busStop id="strb_703#0" lane="703#0_0" startPos="114.3" endPos="126.3" name="Strzebiń Ligonia" friendlyPos="true"/>
   <busStop id="strd_-2875#8" lane="-2875#8_0" startPos="75.4" endPos="87.4" name="Strzebiń Poprzeczna" friendlyPos="true"/>

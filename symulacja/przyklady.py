@@ -4,7 +4,7 @@ Szuka połączeń bez przesiadki albo z jedną przesiadką (min. 2 min wg planu)
 i sprawdza, czy w symulacji przesiadka by się udała (zapas wg wyniki/przystanki.xml).
 Wynik: wyniki/przyklady.json i wyniki/przyklady.md
 """
-import json, re, sys
+import json, os, re, sys
 from collections import defaultdict
 
 NAZWY = {k: v[2] for k, v in json.load(open('../out/data.json'))['stops'].items()}   # nazwy przystanków z tras (skrypty/build.py)
@@ -14,7 +14,7 @@ MIN_PRZES = 120
 plan = json.load(open('plan_kursow.json'))
 sym = {}   # (kurs, przystanek_id) -> (przyjazd, odjazd)
 for m in re.finditer(r'<stopinfo id="([^"]+)" type="bus"[^>]*started="([\d.]+)" ended="([\d.]+)"[^>]*busStop="([^"]+)"',
-                     open('wyniki/przystanki.xml', encoding='utf-8').read()):
+                     open(os.environ.get('STOPS', 'wyniki/przystanki.xml'), encoding='utf-8').read()):
     sym[(m[1], m[4])] = (float(m[2]), float(m[3]))
 
 def kod(sid): return sid.split('_')[0]
