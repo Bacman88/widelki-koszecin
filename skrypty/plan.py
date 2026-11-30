@@ -199,6 +199,18 @@ tt['4']['wd']['Strzebiń Centrum → Łazy'] = {**{k: x for k, x in _v.items() i
 _v = tt['5']['wd']['Koszęcin PKP → Lubliniec PKP']; _st = _v['stops']; _b = _v['trips'][0][0]; _c = _st.index('Rusinowice PKP')
 tt['5']['wd']['Rusinowice PKP → Lubliniec PKP'] = {**{k: x for k, x in _v.items() if k not in ('stops', 'trips')}, 'stops': _st[_c:],
     'trips': [[[x - _b[-1] + 5*60 + 52 for x in _b[_c:]], False]]}
+# 30.11.2026: na 7:00 do Lublińca (6:22) z Cieszowej i Bruśka – krótkie kółka busów, które wtedy stoją:
+# linia 3: Koszęcin PKP 5:26 → Cieszowa 5:38, Cieszowa 5:41 → Rynek 5:48 (linia 1 o 5:53) → Koszęcin PKP 5:53, potem 5:58 jak dotąd;
+# linia 2 (szczytowy bus): Kalety 5:21 → Brusiek 5:34 → Rynek 5:48 (linia 1 o 5:53), Rynek 5:51 → Kalety 6:18, potem 6:22 jak dotąd.
+def _dodaj(ln, wzor, t_start, ref_stop=None, ref_time=None):
+    v = tt[ln]['wd'][wzor]; b = v['trips'][0][0]
+    if ref_stop is not None: sh = ref_time - b[v['stops'].index(ref_stop)]
+    else: sh = t_start - b[0]
+    v['trips'].append([[x + sh for x in b], False]); v['trips'].sort(key=lambda x: x[0][0])
+_dodaj('3', 'Koszęcin PKP → Cieszowa', 5*60+26)
+_dodaj('3', 'Cieszowa → Koszęcin PKP', 5*60+41)
+_dodaj('2', 'Kalety PKP → Koszęcin Rynek', 5*60+21)
+_dodaj('2', 'Koszęcin Rynek → Kalety PKP', 5*60+51)
 # 26.11.2026: linia 1 w dni nauki przez Psary (przystanek Psary Główna przy ul. Głównej, ok. 650 m do szkoły):
 # Płaszczymąka – DW905 Poznańska – Psary Główna – Powstańców – Strażacka – Piasek (+2,5 km, +5 min).
 # Rano kursy do Piasku (Psary ok. 7:23 i 8:23), po południu z Piasku 5 min wcześniej (Psary ok. 14:32 i 15:32).
