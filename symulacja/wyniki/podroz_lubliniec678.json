@@ -1,0 +1,185 @@
+{
+ "tytul": "Do Lublińca na 6:00, 7:00 i 8:00",
+ "odcinki": [
+  {
+   "naglowek": "LINIA 1 · ze Strzebinia",
+   "opis": "na 6:00:  5:14 → 5:52\nna 7:00:  6:14 → 6:52\nna 8:00:  7:14 → 7:52\nbez przesiadki",
+   "kursy": [
+    [
+     "L1_Piasek_01_303",
+     18840.0,
+     20390.0
+    ]
+   ],
+   "od": 18600.0,
+   "do": 20480.0,
+   "nazwy": [
+    "Strzebiń",
+    "Lubliniec PKP"
+   ],
+   "punkty": [
+    [
+     18.900083,
+     50.615128
+    ],
+    [
+     18.690536,
+     50.672101
+    ]
+   ],
+   "krok": 9,
+   "pauza_przed": 2.5,
+   "pauza_po": 3.5
+  },
+  {
+   "naglowek": "LINIA 2 · z Bruśka",
+   "opis": "na 6:00 i 7:00:  5:03 → 5:52\nna 8:00:  6:35 → 7:22\nprzesiadka na Rynku na linię 1",
+   "kursy": [
+    [
+     "L2_KaletyPKP_00_290",
+     17878.0,
+     18944.0
+    ],
+    [
+     "L1_Piasek_01_303",
+     19380.0,
+     20390.0
+    ]
+   ],
+   "od": 17638.0,
+   "do": 20480.0,
+   "nazwy": [
+    "Brusiek",
+    "Koszęcin Rynek",
+    "Lubliniec PKP"
+   ],
+   "punkty": [
+    [
+     18.811603,
+     50.585755
+    ],
+    [
+     18.841072,
+     50.63628
+    ],
+    [
+     18.690536,
+     50.672101
+    ]
+   ],
+   "krok": 9,
+   "pauza_przed": 2.5,
+   "pauza_po": 3.5
+  },
+  {
+   "naglowek": "LINIA 3 · z Cieszowej",
+   "opis": "na 6:00 i 7:00:  5:11 → 5:52\nna 8:00:  6:43 → 7:22\nprzesiadka na Rynku na linię 1",
+   "kursy": [
+    [
+     "L3_LisówPKP_00_296",
+     18308.0,
+     18591.0
+    ],
+    [
+     "L1_Piasek_01_303",
+     19380.0,
+     20390.0
+    ]
+   ],
+   "od": 18068.0,
+   "do": 20480.0,
+   "nazwy": [
+    "Cieszowa",
+    "Koszęcin Rynek",
+    "Lubliniec PKP"
+   ],
+   "punkty": [
+    [
+     18.836669,
+     50.671006
+    ],
+    [
+     18.841078,
+     50.635452
+    ],
+    [
+     18.690536,
+     50.672101
+    ]
+   ],
+   "krok": 9,
+   "pauza_przed": 2.5,
+   "pauza_po": 3.5
+  },
+  {
+   "naglowek": "LINIA 4 · z Łaz",
+   "opis": "na 6:00:  5:00 → 5:52\nna 7:00:  5:34 → 6:22\nna 8:00:  6:34 → 7:22\nprzesiadka w Strzebiniu na linię 1",
+   "kursy": [
+    [
+     "L4_Łazy_00_300",
+     18000.0,
+     18347.0
+    ],
+    [
+     "L1_Piasek_01_303",
+     18840.0,
+     20390.0
+    ]
+   ],
+   "od": 17760.0,
+   "do": 20480.0,
+   "nazwy": [
+    "Łazy",
+    "Strzebiń",
+    "Lubliniec PKP"
+   ],
+   "punkty": [
+    [
+     18.927433,
+     50.636249
+    ],
+    [
+     18.901429,
+     50.614887
+    ],
+    [
+     18.690536,
+     50.672101
+    ]
+   ],
+   "krok": 9,
+   "pauza_przed": 2.5,
+   "pauza_po": 3.5
+  },
+  {
+   "naglowek": "LINIA 5 · z Piłki",
+   "opis": "na 6:00:  5:29 → 5:52\nna 7:00:  6:32 → 6:55\nna 8:00:  7:32 → 7:55\nbez przesiadki",
+   "kursy": [
+    [
+     "L5_RusinowiceP_00_324",
+     19740.0,
+     20690.0
+    ]
+   ],
+   "od": 19500.0,
+   "do": 20780.0,
+   "nazwy": [
+    "Piłka",
+    "Lubliniec PKP"
+   ],
+   "punkty": [
+    [
+     18.758679,
+     50.627618
+    ],
+    [
+     18.690536,
+     50.672101
+    ]
+   ],
+   "krok": 9,
+   "pauza_przed": 2.5,
+   "pauza_po": 3.5
+  }
+ ]
+}
