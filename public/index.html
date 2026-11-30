@@ -132,25 +132,68 @@ section{scroll-margin-top:60px}
 .zmiany ul{margin:8px 0 0;padding-left:20px}.zmiany li{margin:4px 0}
 .zmiany .zm-h{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut,#5d665f);margin:12px 0 2px}
 .jak{background:#fff;border:1px solid var(--rule,#e2ddd0);border-radius:14px;padding:6px 18px 10px;margin-top:14px}.jak summary{font-weight:700;cursor:pointer;padding:8px 0}.jak li{margin:4px 0}
+
+/* --- układ v2: karta narzędzi, zakładki --- */
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--g);margin:0 0 8px}
+.lead{margin:0 0 4px}
+.narz{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:18px 20px;margin:22px 0 0;max-width:900px}
+.narz h2{font-size:19px;margin:0 0 4px}
+.narz>p{margin:0 0 14px;color:var(--mut);font-size:15px}
+.narz .duze{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.narz .duze a{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--g);color:#fff;text-decoration:none;font-weight:700;line-height:1.2}
+.narz .duze a small{display:block;font-weight:500;font-size:12.5px;opacity:.85;margin-top:2px}
+.narz .duze a svg{flex:none}
+.narz .duze a:hover{background:#005a3f}
+.narz .ank{margin:12px 0 0;font-size:15px}.narz .ank a{color:var(--g);font-weight:700}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.social a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.social a.fbk{background:#1877F2;border-color:#1877F2;color:#fff}
+.social a:hover{border-color:var(--g)}
+.nowe{display:inline-block;margin:14px 0 0;font-size:15px;color:var(--ink)}.nowe a{color:var(--g);font-weight:700}
+.spis a.on{background:var(--ink);border-color:var(--ink);color:#fff}.spis a.on::before{background:#fff;color:var(--ink)}
+.js .panel:not(.on){display:none}
+body{overflow-anchor:none}
+.panel>section:first-child{margin-top:8px}
+.dalej{display:flex;justify-content:space-between;gap:10px;margin:34px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.dalej a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;background:#fff;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.dalej a.nx{margin-left:auto;background:var(--g);border-color:var(--g);color:#fff}
+.teaser{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:center}
+.teaser img{width:100%;border-radius:12px;border:1px solid var(--rule);display:block}
+.teaser ul{margin:8px 0 14px;padding-left:20px}
+.pob{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.pob a{display:block;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:16px;color:var(--ink);text-decoration:none}
+.pob a b{display:block;margin-bottom:2px}.pob a span{color:var(--mut);font-size:14px}.pob a:hover{border-color:var(--g)}
+.sister{margin-top:40px}
+.warnbar{position:static}
+@media (max-width:760px){
+ .narz{padding:16px}
+ .narz .duze{grid-template-columns:1fr}
+ .teaser{grid-template-columns:1fr}
+ .spis{position:sticky;top:0;z-index:900;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:var(--paper);margin:18px -20px 0;padding:10px 20px;gap:8px;border-bottom:1px solid var(--rule)}
+ .spis::-webkit-scrollbar{display:none}
+ .spis li{flex:none}
+ .spis a{white-space:nowrap}
+ section{scroll-margin-top:70px}
+}
 </style>
 </head>
 <body>
 <div class="warnbar">⚠️ To NIE jest aktualny rozkład jazdy – tylko propozycja! <span>Propozycja nowej siatki przygotowana przez inicjatywę Widełki Koszęcin i mieszkańców, do dyskusji. Aktualne kursy sprawdzaj na przystankach i u przewoźnika.</span></div>
 <header>
-<div class="tag">Propozycja do dyskusji – nie obowiązuje</div>
+<p class="eyebrow">Gmina Koszęcin · propozycja mieszkańców</p>
 <h1>Busy gminy Koszęcin: jeden węzeł, dojazd z każdej wsi</h1>
-<div class="btns">
-<a class="btn" href="wyszukiwarka/">🔎 Wyszukiwarka połączeń</a>
-<a class="btn" href="dojazdy/">🚆 Dojazdy koleją</a>
-<a class="btn" href="ankieta/" style="background:#f6c700;color:#171512;border-color:#f6c700">📝 Ankieta: pojechałbyś busem?</a>
-<a class="btn sec" href="rozklad/">🕒 Pełny rozkład</a>
-<a class="btn sec" href="mapa/">Zobacz mapę linii</a>
-<a class="btn sec" href="dokumenty/siatka-busow-koszecin.pdf">Pobierz propozycję (PDF)</a>
-<a class="btn sec" href="dokumenty/siatka-busow-koszecin-druk.pdf">🖨️ Wersja do druku</a>
-<a class="btn sec" href="wspolna/">💬 Wspólna mapa – czego potrzebujesz?</a>
-<a class="btn fb" href="https://www.facebook.com/profile.php?id=61596843062847" target="_blank" rel="noopener">Obserwuj na Facebooku</a>
+<p class="lead">Pięć linii busów spotyka się co godzinę na Rynku w Koszęcinie, a linia 1 jeździ bez przesiadki do Lublińca. Propozycja inicjatywy Widełki Koszęcin i mieszkańców – to nie jest obowiązujący rozkład jazdy.</p>
+<div class="narz">
+<h2>Sprawdź swój dojazd</h2>
+<p>Skąd, dokąd i o której – w proponowanej siatce, razem z pociągami.</p>
+<div class="duze">
+<a href="wyszukiwarka/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Wyszukiwarka połączeń<small>busy i pociągi z przesiadkami</small></span></a>
+<a href="rozklad/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Pełny rozkład<small>wszystkie linie i przystanki</small></span></a>
+<a href="mapa/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Mapa linii<small>trasy i przystanki na mapie</small></span></a>
 </div>
-<div class="warnbox"><b>Uwaga: to nie jest obowiązujący rozkład jazdy.</b> Wszystkie linie, trasy i godziny na tej stronie to <b>propozycja</b> przygotowana przez inicjatywę Widełki Koszęcin i mieszkańców, do dyskusji. Nie planuj podróży na podstawie tej strony.</div>
+<p class="ank">📝 Pojechałbyś busem? <a href="ankieta/">Wypełnij ankietę</a> – 2–3 minuty, anonimowo.</p>
+</div>
+<p class="social"><a class="fbk" href="https://www.facebook.com/profile.php?id=61596843062847" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg>Obserwuj na Facebooku</a><a href="https://github.com/Bacman88/widelki-koszecin"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Projekt na GitHubie</a></p>
 <div class="intro">
 <h2>Nowa siatka busów dla całej gminy – w skrócie</h2>
 <p>Propozycja mieszkańców, jak połączyć busami wszystkie miejscowości gminy Koszęcin z Lublińcem, ze szkołami i z koleją. Zamiast osobnych kursów do każdej wsi: <b>jeden węzeł przesiadkowy na Rynku</b> i rozkład, który powtarza się co godzinę o tych samych minutach.</p>
@@ -161,62 +204,20 @@ section{scroll-margin-top:60px}
 <div><b>🚆 Busy + pociągi</b><span>Przystanki przy 7 stacjach: Koszęcin, Strzebiń, Lisów, Rusinowice, Kalety, Boronów i Lubliniec.</span></div>
 </div>
 </div>
-<ul class="spis">
-<li><a class="wyr" href="#schemat">Schemat linii</a></li>
-<li><a href="#linie">Linie i trasy</a></li>
-<li><a href="#wezel">Jak działa węzeł</a></li>
-<li><a href="#symulacja">Symulacja ruchu (film)</a></li>
-<li><a href="#rano">Rano do Lublińca</a></li>
-<li><a href="#popoludnie">Po południu do domu</a></li>
-<li><a href="#przyklady">Przykładowe podróże</a></li>
-<li><a href="#finanse">Skąd pieniądze?</a></li>
-<li><a href="imprezy/">Busami na Święto Śląska</a></li>
-<li><a href="wyszukiwarka/">Wyszukiwarka połączeń</a></li>
-<li><a href="dojazdy/">Dojazdy koleją</a></li>
-<li><a class="wyr" href="ankieta/">Ankieta: czy pojechałbyś busem?</a></li>
-<li><a href="rozklad/">Pełny rozkład</a></li>
-<li><a href="porownanie/">Dziś i w propozycji – porównanie</a></li>
-<li><a href="#zmiany">Co nowego</a></li>
-<li><a href="#mapa">Mapa interaktywna</a></li>
-<li><a href="#zdanie">Twoje zdanie</a></li>
-<li><a href="#rower">Rowerowy Strzebiń</a></li>
-<li><a href="#o-nas">Kim jesteśmy?</a></li>
+<p class="nowe">🆕 29 listopada: <a href="#co-nowego">zmiany po Waszych odpowiedziach w ankiecie →</a></p>
+<ul class="spis" id="spis">
+<li><a href="#linie-i-wezel">Linie i węzeł</a></li>
+<li><a href="#dojazdy">Rano i po południu</a></li>
+<li><a href="#symulacja-ruchu">Symulacja ruchu</a></li>
+<li><a href="#mapa-interaktywna">Mapa</a></li>
+<li><a href="#koleja">Dojazdy koleją</a></li>
+<li><a href="#porownanie">Dziś i w propozycji</a></li>
+<li><a href="#co-nowego">Co nowego</a></li>
+<li><a href="#do-pobrania">Do pobrania</a></li>
 </ul>
-<details class="zmiany" id="zmiany" open><summary>Co nowego – aktualizacja 29 listopada 2026</summary>
-<p class="zm-h">Po Waszych odpowiedziach w ankiecie</p><ul>
-<li><b>Na 6:00 do Lublińca</b> – pisaliście, że większość zakładów zaczyna pracę o 6:00, a nie ma czym dojechać. Teraz linia 1 jest w Lublińcu o 5:22 i 5:52 (Powstańców Śląskich 5:17 i 5:47), z przesiadką na Rynku albo w Strzebiniu także z Cieszowej (5:11), Bruśka (5:03), Łaz (5:00) i Piłki (5:29). Na 7:00 (Lubliniec 6:22) z Cieszowej o 5:41 i z Bruśka o 5:34.</li>
-<li><b>Koszęcin – Lubliniec szybszą linią 1 na 8:00</b> – z Rynku o 7:23, w Lublińcu 7:52; powrót z Lublińca o 14:03, na Rynku 14:30. W szczytach linia 1 jeździ co pół godziny.</li>
-<li><b>Cieszowa – Prądy</b> – linia 3 jeździ do Cieszowej co godzinę, więc jest dojazd w ciągu dnia, a powrót po 16:00 jest w Cieszowej o 17:10 zamiast 18:10.</li>
-<li><b>Wieczorem do Piłki, Rusinowic i Sadowa</b> – linia 5 od 14:00 co godzinę do wieczora.</li>
-<li><b>Jeszcze bez rozwiązania</b> – dojazd z Łaz na pociąg do Tarnowskich Gór o 7:25 w Strzebiniu (na razie linia 4 o 6:34 i oczekiwanie albo pociąg o 6:58) i przyjazd do Rusinowic przed 7:20. Zbieramy dalej odpowiedzi – im więcej ich będzie, tym łatwiej dobrać godziny.</li>
-</ul>
-<p class="zm-h">Nowe na stronie</p><ul>
-<li><b><a href="porownanie/">Dziś i w propozycji</a></b> – ten sam dzień roboczy, dwa rozkłady: wszystkie dzisiejsze kursy GTV przez gminę obok proponowanej siatki. Film z symulacji, liczba kursów w każdej godzinie i dojazdy do Koszęcina z każdej miejscowości.</li>
-<li><b><a href="ankieta/">Ankieta: czy pojechałbyś busem?</a></b> – wpisz swoją codzienną podróż (np. Strzebiń → Koszęcin na 8:00, powrót po 16:00), zobacz połączenia w proponowanej siatce i powiedz, czy byś z nich skorzystał. Anonimowo, 2–3 minuty.</li>
-<li><b><a href="dojazdy/">Dojazdy koleją</a></b> – porównanie: sama kolej ze stacji Rusinowice, Koszęcin, Strzebiń i Lubliniec albo z proponowanymi busami prosto z miejscowości, do Lublińca, Częstochowy, Tarnowskich Gór, Katowic, Opola i stacji w okolicy.</li>
-<li><b><a href="#finanse">Skąd pieniądze?</a></b> – jak można sfinansować siatkę: dopłaty z budżetu państwa (FRPA, do 3 zł/km), dowozy szkolne w jednej siatce, kursy na zamówienie, porozumienia z sąsiednimi gminami, proste bilety i kursy na imprezy.</li>
-<li><b><a href="imprezy/">Busami na Święto Śląska</a></b> – przykładowy rozkład na dużą imprezę w Koszęcinie: dojazdy z całej gminy i wspólne powroty z Rynku o 21:15 i 23:15.</li>
-<li><b><a href="rozklad/">Pełny rozkład</a> i <a href="wyszukiwarka/">wyszukiwarka połączeń</a></b> – wszystkie linie razem z pociągami Kolei Śląskich, POLREGIO i PKP Intercity według rozkładu od 13 grudnia 2026.</li>
-</ul>
-<p class="zm-h">Zmiany w siatce</p><ul>
-<li><b>Linia 5 wieczorem co godzinę</b> – w dni robocze dodatkowo z Lublińca o 18:00 (Sadów, Piłka, Rusinowice Straż 18:20, Koszęcin PKP 18:54) i z Koszęcina o 19:01 (Rusinowice 19:28, Lubliniec 19:55). Od 14:00 linia 5 jeździ co godzinę do wieczora – powroty z pracy do Piłki, Rusinowic i Sadowa.</li>
-<li><b>Wcześnie rano do Lublińca</b> – w dni robocze linia 1 już z Piasku o 4:33 i 5:03 (Strzebiń Centrum 4:44 i 5:14, Koszęcin Rynek 4:53 i 5:23), w Lublińcu o 5:22 i 5:52, na zmiany od 5:30 i 6:00. Z Cieszowej, Hadry, Mochały i Chwostka pierwsza linia 3 jedzie wcześniej: z Lisowa 4:56, z Cieszowej 5:11, na Rynku 5:18 – przesiadka na linię 1 o 5:23. Z Bruśka pierwsza linia 2 też wcześniej: z Kalet 4:50, z Bruśka 5:03, na Rynku 5:17 – przesiadka na linię 1 o 5:23. Z Łaz wczesny kurs linii 4 o 5:00 (Strzebiń Stary 5:03, Strzebiń Szkoła 5:06, Strzebiń Centrum 5:07 – przesiadka na linię 1 o 5:14), a z Piłki linia 5 o 5:29 (Rusinowice PKP 5:24, Sadów 5:38–5:44, Lubliniec 5:52). Na 7:00 do Lublińca (6:22) dodatkowo z Cieszowej o 5:41 i z Bruśka o 5:34 – przesiadka na Rynku na linię 1 o 5:53.</li>
-<li><b>Linia 1 w szczytach co pół godziny</b> – w dni robocze dodatkowe kursy w połowie godziny: z Piasku 6:03, 7:03, 13:03, 14:03 i 15:03 (Strzebiń Centrum ok. :14, Koszęcin Rynek :23, Lubliniec :52), z Lublińca 6:03, 7:03, 8:03, 14:03, 15:03 i 16:03 (Koszęcin Rynek :30, Piasek :50). Do Lublińca na 7:00 i 8:00, z Lublińca zaraz po zmianie o 14:00.</li>
-<li><b>Weekend skromniej</b> – w sobotę linia 1 co 2 godziny jednym busem (z Piasku 7:33–21:33, z Lublińca 8:33–22:33). W niedzielę linia 1 pięć razy w każdą stronę (z Piasku od 10:33, z Lublińca od 11:33, ostatni 21:33), pozostałe linie na zamówienie.</li>
-<li><b>Nowa linia 5</b> – Koszęcin PKP – Rynek – Irki – Wierzbie – Rusinowice – Piłka – Sadów – Lubliniec PKP. Piłka i Rusinowice bez przesiadki do Lublińca (z Piłki 22 min) i do Koszęcina, a Sadów ma bus do Lublińca co ok. pół godziny. Co 2 godziny, w szczytach co godzinę; na stacji Koszęcin PKP czeka od :54 do :01 na pociągi.</li>
-<li><b>Linia 4 co godzinę</b> – Łazy – Strzebiń – Koszęcin PKP – Rynek przez cały dzień. W szczytach z przesiadką w Strzebiniu na linię 1 do Lublińca, poza szczytem 15 minut później, więc Strzebiń ma dwa różne odjazdy do Koszęcina w godzinie. W dni robocze ostatni z Rynku do Łaz o 22:18, w weekend o 20:18 (na zamówienie).</li>
-<li><b>Rzyce i Cieszowa</b> – linia 3 zatrzymuje się w Rzycach i z Koszęcina do Cieszowej jedzie co godzinę, ostatni kurs o 20:58 (dalej do Lisowa co 2 godziny, w szczytach co godzinę). Linia 5 zajeżdża do Rzyc Centrum.</li>
-<li><b>Linia 4 wieczorem</b> – w dni robocze z Rynku do Strzebinia i Łaz jeszcze o 21:18 i 22:18 (Strzebiń Centrum 21:39 i 22:39), żeby po pracy w Koszęcinie wrócić do domu. Przystanek „Płaszczymąka” bez dopisku.</li>
-<li><b>Linia 1 przez Psary w dni nauki</b> – przystanek Psary Główna (ok. 650 m do szkoły). Z Psar 6:01 i 7:01 (Koszęcin Rynek 6:23 i 7:23, Lubliniec 6:52 i 7:52) oraz 14:31 i 15:31 (Koszęcin 14:53 i 15:53, z przesiadkami do całej gminy). Do Psar z Koszęcina 7:00, 8:00, 15:30 i 16:30 (Psary 7:23, 8:23, 15:53 i 16:53).</li>
-<li><b>Nowe przystanki</b> – m.in. Strzebiń Centrum, Strzebiń Ligonia, Stary Strzebiń, Koszęcin Ligonia, Koszęcin Lubliniecka, Koszęcin Święta Trójca, Rusinowice Straż, przystanki w Sadowie i w Lublińcu, Brusiek Kościelna, Kalety Drutarnia i Kalety 1 Maja. Na żądanie: Bukowiec Katowicka, Prądy, Wierzbie Las, Cieszowa Północ; Kurzychowe jako opcja na kursy szkolne.</li>
-</ul>
-<p class="zm-h">Symulacja</p><ul>
-<li><b>Pociągi jadą swoim rozkładem</b> – każdy osobno, z prawdziwymi godzinami, także PKP Intercity. Kadr filmu obejmuje Herby i całą stację Kalety. Ciekawostka: POLREGIO 44312 jedzie z Lublińca przez Lisów do Herb Starych, tam zmienia kierunek i jedzie przez Boronów i Strzebiń do Tarnowskich Gór (Lubliniec 7:22 → Strzebiń 8:03).</li>
-<li><b>Nowy film z całego dnia</b> (4:30–22:00) i opis, <a href="#jak-liczona">jak liczona jest symulacja</a>.</li>
-</ul></details>
 </header>
 <main>
-
+<div class="panel" id="linie-i-wezel">
 <section id="schemat">
 <h2>Schemat linii</h2>
 <div class="warn-inline">Proponowany – nie obowiązuje</div>
@@ -248,28 +249,10 @@ section{scroll-margin-top:60px}
 </div>
 <p class="note"><b>Wymóg infrastrukturalny:</b> węzeł na Rynku potrzebuje miejsca dla kilku busów naraz. O :49–:03 stoją tam dojazdówki 2, 3, 4 i 5, a linia 1 przejeżdża w obie strony, czyli w jednej chwili jest tam do 6 busów. Potrzebne są miejsca postojowe dla busów i przystanek koło Boogie Woogie, kosztem części miejsc parkingowych. To jest do zrobienia, ale w centrum już teraz bywa trudno zaparkować, więc przebudowę przystanku warto zaplanować razem z rozwiązaniem parkowania w pobliżu Rynku. Z drugiej strony każdy, kto przyjedzie na Rynek busem, nie zajmuje miejsca parkingowego.</p>
 </section>
-
-<section id="symulacja">
-<h2>Symulacja ruchu</h2>
-<div class="warn-inline">Symulacja propozycji – nie obowiązujący rozkład</div>
-<div class="filmsw" role="group" aria-label="Pora dnia"><button type="button" class="on" onclick="film(this,'film','Poranek dnia roboczego (5:00–10:30), 1 sekunda filmu to 10 minut')">Rano 5:00–10:30</button><button type="button" onclick="film(this,'film_popoludnie','Popołudnie dnia roboczego (13:00–18:00), powroty ze szkół i pracy, 1 sekunda filmu to 10 minut')">Po południu 13:00–18:00</button><button type="button" onclick="film(this,'film_dzien','Cały dzień roboczy (4:30–22:00), 1 sekunda filmu to 15 minut')">Cały dzień 4:30–22:00</button></div>
-<video id="filmv" class="map" src="symulacja/film.mp4" poster="symulacja/film_kadr.png" autoplay muted loop playsinline controls preload="metadata"></video>
-<p class="note"><span id="filmopis">Poranek dnia roboczego (5:00–10:30), 1 sekunda filmu to 10 minut</span>. Busy jadą proponowanym rozkładem po prawdziwych drogach, razem z samochodami, pociągami i zamykanymi rogatkami. Czerwone odcinki to wolny ruch. <a href="#jak-liczona">Jak to jest liczone?</a></p>
-<div class="grid3">
-<div class="card"><div class="big">71 z 71</div>przesiadek na Rynku udanych – dojazdówki zdążają na linię 1 i na odjazd :03.</div>
-<div class="card"><div class="big">7 z 7</div>przesiadek w Strzebiniu w szczytach z linii 4 z Łaz na linię 1 do Lublińca, z zapasem co najmniej 3 minut.</div>
-<div class="card"><div class="big">≤ 0,5 min</div>największe spóźnienie busa w symulacji – rozkład ma zapas nawet przy rogatkach w Lublińcu.</div>
+<nav class="dalej"><a class="nx" href="#dojazdy">Rano i po południu →</a></nav>
 </div>
-<details class="jak" id="jak-liczona" open><summary>Jak liczona jest symulacja?</summary><ul>
-<li><b>Program i mapa:</b> SUMO (otwarty symulator ruchu), sieć dróg i torów z OpenStreetMap.</li>
-<li><b>Busy:</b> jadą proponowanym rozkładem, do 50 km/h w terenie zabudowanym i do 70 km/h poza nim, nie szybciej niż pozwala znak na danej drodze; przyspieszają i hamują jak bus długości ok. 8,5 m. Postój trwa 20 s na węzłach (Rynek, stacje, Strzebiń, Lubliniec), 10 s na zwykłym przystanku i 6 s na przystanku na żądanie, a na węzłach bus czeka do godziny odjazdu z rozkładu.</li>
-<li><b>Rozkład:</b> ułożony przy średniej prędkości ok. 40 km/h razem z postojami. Symulacja sprawdza, czy przy prawdziwym ruchu da się go dotrzymać i czy przesiadki się udają.</li>
-<li><b>Samochody:</b> ok. 51 tys. aut na dobę, dobranych tak, żeby zgadzały się z pomiarami ruchu GPR 2020/21 (18 punktów na DW905, DW906, DW907, DW908, DW789, DK11 i DK46), ze szczytami 6–8 i 14–17. Na większości punktów różnica między pomiarem a symulacją to do 5%.</li>
-<li><b>Pociągi:</b> Koleje Śląskie, POLREGIO i PKP Intercity według rozkładu na dzień roboczy 14 grudnia 2026, każdy stoi na stacji do godziny odjazdu. Pociągi towarowe jeżdżą w przybliżeniu. Rogatki zamykają się przed każdym pociągiem i zatrzymują auta i busy.</li>
-<li><b>Czego nie liczy:</b> wsiadania pasażerów (postój ma stały czas), pogody, wypadków ani objazdów. Pliki i szczegóły: <a href="https://github.com/Bacman88/widelki-koszecin/tree/main/symulacja">repozytorium, folder symulacja</a>.</li>
-</ul></details>
-</section>
 
+<div class="panel" id="dojazdy">
 <section id="rano">
 <h2>Każda miejscowość: rano do Lublińca</h2>
 <div class="warn-inline">Przykładowe godziny z proponowanego rozkładu – nie obowiązują</div>
@@ -333,57 +316,118 @@ section{scroll-margin-top:60px}
 <div class="alt">Linia 4 jeździ co godzinę: wcześniej Łazy 6:34, poza szczytem o :49.</div></div>
 </div>
 </section>
-
-<section id="finanse">
-<h2>Fajnie, ale skąd wziąć pieniądze na tyle połączeń?</h2>
-<p>Siatka to ok. 684 tys. wozokilometrów rocznie. Celem nie jest zarabianie na busach, tylko jak najwięcej połączeń dla mieszkańców przy jak najmniejszym wkładzie gminy. Pomagają w tym rozwiązania, które już działają w wielu gminach w Polsce:</p>
-<div class="grid3">
-<div class="card"><div class="big">do 3 zł/km</div><b>Fundusz rozwoju przewozów autobusowych (FRPA).</b> Budżet państwa dopłaca do 3 zł do każdego wozokilometra linii organizowanej przez gminę, a gmina pokrywa co najmniej 10% straty na linii. Wnioski przyjmuje urząd wojewódzki, nabór jest jesienią na kolejny rok. Umowę o dopłatę można zawrzeć nawet na 10 lat.</div>
-<div class="card"><div class="big">dowozy</div><b>Dowozy szkolne w jednej siatce.</b> Gmina i tak organizuje dowóz uczniów. Jeśli uczniowie jeżdżą liniami 1, 4 i 5 (w tym przez Psary w dni nauki), część osobnych kursów szkolnych przestaje być potrzebna, a te pieniądze pracują na całą siatkę.</div>
-<div class="card"><div class="big">na zamówienie</div><b>Kursy na zamówienie.</b> W weekendy linie 3, 4 i 5, a w niedzielę także linia 2, jeżdżą tylko wtedy, gdy ktoś zamówi przejazd. Bus, który nie wyjeżdża, nie kosztuje, a połączenie wciąż jest w rozkładzie.</div>
-<div class="card"><div class="big">sąsiedzi</div><b>Porozumienia z sąsiednimi gminami.</b> Linie dojeżdżają do Lublińca, Kalet, Lisowa i Boronowa. Do organizowania takich linii potrzebne są porozumienia z tymi gminami, a przy okazji można rozmawiać o współfinansowaniu kursów, z których korzystają też ich mieszkańcy.</div>
-<div class="card"><div class="big">bilety</div><b>Proste bilety.</b> Bez opłat dla dzieci, młodzieży i seniorów, a dla pozostałych przystępny bilet miesięczny. Bilety nie przyniosą zysku, ale zmniejszają stratę. Bezpłatne przejazdy dla wybranych grup nie zamykają drogi do dopłaty z FRPA.</div>
-<div class="card"><div class="big">imprezy</div><b>Kursy na imprezy.</b> Dożynki, festyny, Święto Śląska w Koszęcinie: tego dnia te same busy jeżdżą dodatkowo na te same przystanki, z powrotami późnym wieczorem. Na drogach i parkingach jest mniej aut, a na imprezę dojedzie więcej osób, także tych bez samochodu, i każdy bezpiecznie wróci do domu. Koszt takich kursów można dzielić z organizatorem imprezy albo sponsorem. <a href="imprezy/">Przykładowy rozkład na Święto Śląska →</a></div>
-<div class="card"><div class="big">mniej km</div><b>Tylko potrzebne kilometry.</b> Mniejsze busy, krótsze kursy poza szczytem i brak późnych kursów tam, gdzie nikt nie jeździ. Symulacja pokazuje, które odcinki są naprawdę potrzebne, więc rozkład można przyciąć na podstawie liczb.</div>
+<nav class="dalej"><a href="#linie-i-wezel">← Linie i węzeł</a><a class="nx" href="#symulacja-ruchu">Symulacja ruchu →</a></nav>
 </div>
-<p class="note">Zasady dopłat opisuje ustawa z 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (<a href="https://www.gov.pl/web/infrastruktura/fundusz-rozwoju-przewozow-autobusowych" target="_blank" rel="noopener">gov.pl – FRPA</a>). W Sejmie jest projekt zmian tej ustawy, więc szczegóły mogą się zmienić.</p>
-</section>
 
+<div class="panel" id="symulacja-ruchu">
+<section id="symulacja">
+<h2>Symulacja ruchu</h2>
+<div class="warn-inline">Symulacja propozycji – nie obowiązujący rozkład</div>
+<div class="filmsw" role="group" aria-label="Pora dnia"><button type="button" class="on" onclick="film(this,'film','Poranek dnia roboczego (5:00–10:30), 1 sekunda filmu to 10 minut')">Rano 5:00–10:30</button><button type="button" onclick="film(this,'film_popoludnie','Popołudnie dnia roboczego (13:00–18:00), powroty ze szkół i pracy, 1 sekunda filmu to 10 minut')">Po południu 13:00–18:00</button><button type="button" onclick="film(this,'film_dzien','Cały dzień roboczy (4:30–22:00), 1 sekunda filmu to 15 minut')">Cały dzień 4:30–22:00</button></div>
+<video id="filmv" class="map" src="symulacja/film.mp4" poster="symulacja/film_kadr.png" autoplay muted loop playsinline controls preload="metadata"></video>
+<p class="note"><span id="filmopis">Poranek dnia roboczego (5:00–10:30), 1 sekunda filmu to 10 minut</span>. Busy jadą proponowanym rozkładem po prawdziwych drogach, razem z samochodami, pociągami i zamykanymi rogatkami. Czerwone odcinki to wolny ruch. <a href="#jak-liczona">Jak to jest liczone?</a></p>
+<div class="grid3">
+<div class="card"><div class="big">71 z 71</div>przesiadek na Rynku udanych – dojazdówki zdążają na linię 1 i na odjazd :03.</div>
+<div class="card"><div class="big">7 z 7</div>przesiadek w Strzebiniu w szczytach z linii 4 z Łaz na linię 1 do Lublińca, z zapasem co najmniej 3 minut.</div>
+<div class="card"><div class="big">≤ 0,5 min</div>największe spóźnienie busa w symulacji – rozkład ma zapas nawet przy rogatkach w Lublińcu.</div>
+</div>
+<details class="jak" id="jak-liczona" open><summary>Jak liczona jest symulacja?</summary><ul>
+<li><b>Program i mapa:</b> SUMO (otwarty symulator ruchu), sieć dróg i torów z OpenStreetMap.</li>
+<li><b>Busy:</b> jadą proponowanym rozkładem, do 50 km/h w terenie zabudowanym i do 70 km/h poza nim, nie szybciej niż pozwala znak na danej drodze; przyspieszają i hamują jak bus długości ok. 8,5 m. Postój trwa 20 s na węzłach (Rynek, stacje, Strzebiń, Lubliniec), 10 s na zwykłym przystanku i 6 s na przystanku na żądanie, a na węzłach bus czeka do godziny odjazdu z rozkładu.</li>
+<li><b>Rozkład:</b> ułożony przy średniej prędkości ok. 40 km/h razem z postojami. Symulacja sprawdza, czy przy prawdziwym ruchu da się go dotrzymać i czy przesiadki się udają.</li>
+<li><b>Samochody:</b> ok. 51 tys. aut na dobę, dobranych tak, żeby zgadzały się z pomiarami ruchu GPR 2020/21 (18 punktów na DW905, DW906, DW907, DW908, DW789, DK11 i DK46), ze szczytami 6–8 i 14–17. Na większości punktów różnica między pomiarem a symulacją to do 5%.</li>
+<li><b>Pociągi:</b> Koleje Śląskie, POLREGIO i PKP Intercity według rozkładu na dzień roboczy 14 grudnia 2026, każdy stoi na stacji do godziny odjazdu. Pociągi towarowe jeżdżą w przybliżeniu. Rogatki zamykają się przed każdym pociągiem i zatrzymują auta i busy.</li>
+<li><b>Czego nie liczy:</b> wsiadania pasażerów (postój ma stały czas), pogody, wypadków ani objazdów. Pliki i szczegóły: <a href="https://github.com/Bacman88/widelki-koszecin/tree/main/symulacja">repozytorium, folder symulacja</a>.</li>
+</ul></details>
+</section>
+<nav class="dalej"><a href="#dojazdy">← Rano i po południu</a><a class="nx" href="#mapa-interaktywna">Mapa →</a></nav>
+</div>
+
+<div class="panel" id="mapa-interaktywna">
 <section id="mapa">
 <h2>Mapa</h2>
 <div class="warn-inline">Proponowane trasy – nie obowiązują</div>
-<div class="mapwrap" id="mapwrap"><iframe src="mapa/" title="Interaktywna mapa proponowanych linii" loading="lazy"></iframe>
+<div class="mapwrap" id="mapwrap"><iframe data-src="mapa/" src="about:blank" title="Interaktywna mapa proponowanych linii" loading="lazy"></iframe>
 <button class="zoombtn" type="button" onclick="pelny('mapwrap',this)">⛶ Powiększ mapę</button></div>
 <p class="note">Mapę można przybliżać i przesuwać (dwoma palcami na telefonie). Gruba linia: co godzinę, cienka: co 2 godziny, przerywana: linia 1 przez Psary w dni nauki. <a href="mapa/">Otwórz mapę na całą stronę</a>.</p>
 </section>
+<nav class="dalej"><a href="#symulacja-ruchu">← Symulacja ruchu</a><a class="nx" href="#koleja">Dojazdy koleją →</a></nav>
+</div>
 
-<section id="zdanie">
-<h2>Twoje zdanie: wspólna mapa</h2>
-<a class="sister" href="wspolna/"><div class="ico">💬</div><div><b>Napisz, czego potrzebujesz</b><span>Skąd i dokąd chcesz dojechać i na którą, gdzie brakuje przystanku, co zmienić w liniach i godzinach. Propozycje są sprawdzane i pokazywane na wspólnej mapie – można też zagłosować „też tego potrzebuję”.</span></div></a>
-</section>
-
+<div class="panel" id="koleja">
 <section>
-<h2>Wyszukiwarka połączeń</h2>
-<p>Proponowane busy razem z rozkładem pociągów Kolei Śląskich i POLREGIO obowiązującym od 13 grudnia 2026. Wybierasz skąd, dokąd i o której – dostajesz połączenie z przesiadkami, a długie czekanie jest od razu zaznaczone. <a href="wyszukiwarka/">Otwórz wyszukiwarkę</a>.</p>
+<h2>Dojazdy koleją</h2>
+<p>Pociągiem z gminy do Lublińca, Częstochowy, Tarnowskich Gór, Katowic i Opola: sama kolej ze stacji Rusinowice, Koszęcin, Strzebiń i Lubliniec albo z proponowanymi busami prosto z miejscowości. Rozkład kolejowy od 13 grudnia 2026.</p>
+<p><a class="btn" href="dojazdy/">🚆 Otwórz dojazdy koleją</a></p>
 </section>
+<nav class="dalej"><a href="#mapa-interaktywna">← Mapa</a><a class="nx" href="#porownanie">Dziś i w propozycji →</a></nav>
+</div>
 
-<section id="rower">
-<h2>Drugi projekt: Rowerowy Strzebiń</h2>
-<a class="sister" href="https://rowerowy-strzebin.smart-ant.pl"><div class="ico">🚲</div><div><b>Rowerowy Strzebiń – HUB rowerowy</b><span>Propozycja oznakowania rowerowego Sołectwa Strzebiń: tabliczki kierunkowe, sieć węzłów, trasy pokazowe i mapa stanu dróg. Rower + bus + pociąg to razem dobry sposób na poruszanie się po gminie.</span></div></a>
-<div class="btns male"><a class="btn sec" href="https://rowerowy-strzebin.smart-ant.pl">🚲 Strona HUB-u rowerowego</a><a class="btn fb" href="https://www.facebook.com/profile.php?id=61596715731745" target="_blank" rel="noopener">HUB rowerowy na Facebooku</a></div>
+<div class="panel" id="porownanie">
+<section>
+<h2>Dziś i w propozycji – porównanie</h2>
+<div class="teaser"><a href="porownanie/"><img src="og-porownanie.png" alt="Porównanie dzisiejszych kursów i proponowanej siatki" loading="lazy"></a><div>
+<p>Ten sam dzień roboczy, dwa rozkłady: wszystkie dzisiejsze kursy GTV przez gminę obok proponowanej siatki.</p>
+<ul><li>liczba kursów w każdej godzinie,</li><li>dojazd do Koszęcina z każdej miejscowości,</li><li>film z symulacji – oba rozkłady obok siebie.</li></ul>
+<a class="btn" href="porownanie/">Zobacz porównanie</a></div></div>
 </section>
+<nav class="dalej"><a href="#koleja">← Dojazdy koleją</a><a class="nx" href="#co-nowego">Co nowego →</a></nav>
+</div>
 
-<section id="o-nas">
-<h2>Kim jesteśmy?</h2>
-<p><b>Widełki Koszęcin</b> to grupa mieszkańców gminy Koszęcin, która przygotowała tę propozycję siatki busów. Nazwa nawiązuje do widełek czasowych: rozkład układamy tak, żeby przesiadki między busami i pociągami mieściły się w kilku minutach, a mieszkańcy – w swoich godzinach do pracy, szkoły i z powrotem.</p>
-<p>Nie jesteśmy urzędem ani przewoźnikiem. Strona pokazuje propozycję do dyskusji – policzoną, sprawdzoną w symulacji i poprawianą na podstawie opinii mieszkańców. Każda odpowiedź w <a href="ankieta/">ankiecie</a> i każdy wpis na <a href="wspolna/">wspólnej mapie</a> pomaga ją ulepszyć.</p>
-<div class="btns male"><a class="btn fb" href="https://www.facebook.com/profile.php?id=61596843062847" target="_blank" rel="noopener">Napisz do nas na Facebooku</a><a class="btn sec" href="ankieta/">📝 Wypełnij ankietę</a></div>
+<div class="panel" id="co-nowego">
+<section>
+<h2>Co nowego</h2>
+<div class="zmiany">
+<p class="note" style="margin:0">Aktualizacja 29 listopada 2026</p>
+<p class="zm-h">Po Waszych odpowiedziach w ankiecie</p><ul>
+<li><b>Na 6:00 do Lublińca</b> – pisaliście, że większość zakładów zaczyna pracę o 6:00, a nie ma czym dojechać. Teraz linia 1 jest w Lublińcu o 5:22 i 5:52 (Powstańców Śląskich 5:17 i 5:47), z przesiadką na Rynku albo w Strzebiniu także z Cieszowej (5:11), Bruśka (5:03), Łaz (5:00) i Piłki (5:29). Na 7:00 (Lubliniec 6:22) z Cieszowej o 5:41 i z Bruśka o 5:34.</li>
+<li><b>Koszęcin – Lubliniec szybszą linią 1 na 8:00</b> – z Rynku o 7:23, w Lublińcu 7:52; powrót z Lublińca o 14:03, na Rynku 14:30. W szczytach linia 1 jeździ co pół godziny.</li>
+<li><b>Cieszowa – Prądy</b> – linia 3 jeździ do Cieszowej co godzinę, więc jest dojazd w ciągu dnia, a powrót po 16:00 jest w Cieszowej o 17:10 zamiast 18:10.</li>
+<li><b>Wieczorem do Piłki, Rusinowic i Sadowa</b> – linia 5 od 14:00 co godzinę do wieczora.</li>
+<li><b>Jeszcze bez rozwiązania</b> – dojazd z Łaz na pociąg do Tarnowskich Gór o 7:25 w Strzebiniu (na razie linia 4 o 6:34 i oczekiwanie albo pociąg o 6:58) i przyjazd do Rusinowic przed 7:20. Zbieramy dalej odpowiedzi – im więcej ich będzie, tym łatwiej dobrać godziny.</li>
+</ul>
+<p class="zm-h">Nowe na stronie</p><ul>
+<li><b><a href="porownanie/">Dziś i w propozycji</a></b> – ten sam dzień roboczy, dwa rozkłady: wszystkie dzisiejsze kursy GTV przez gminę obok proponowanej siatki. Film z symulacji, liczba kursów w każdej godzinie i dojazdy do Koszęcina z każdej miejscowości.</li>
+<li><b><a href="ankieta/">Ankieta: czy pojechałbyś busem?</a></b> – wpisz swoją codzienną podróż (np. Strzebiń → Koszęcin na 8:00, powrót po 16:00), zobacz połączenia w proponowanej siatce i powiedz, czy byś z nich skorzystał. Anonimowo, 2–3 minuty.</li>
+<li><b><a href="dojazdy/">Dojazdy koleją</a></b> – porównanie: sama kolej ze stacji Rusinowice, Koszęcin, Strzebiń i Lubliniec albo z proponowanymi busami prosto z miejscowości, do Lublińca, Częstochowy, Tarnowskich Gór, Katowic, Opola i stacji w okolicy.</li>
+<li><b><a href="rozklad/">Pełny rozkład</a> i <a href="wyszukiwarka/">wyszukiwarka połączeń</a></b> – wszystkie linie razem z pociągami Kolei Śląskich, POLREGIO i PKP Intercity według rozkładu od 13 grudnia 2026.</li>
+</ul>
+<p class="zm-h">Zmiany w siatce</p><ul>
+<li><b>Linia 5 wieczorem co godzinę</b> – w dni robocze dodatkowo z Lublińca o 18:00 (Sadów, Piłka, Rusinowice Straż 18:20, Koszęcin PKP 18:54) i z Koszęcina o 19:01 (Rusinowice 19:28, Lubliniec 19:55). Od 14:00 linia 5 jeździ co godzinę do wieczora – powroty z pracy do Piłki, Rusinowic i Sadowa.</li>
+<li><b>Wcześnie rano do Lublińca</b> – w dni robocze linia 1 już z Piasku o 4:33 i 5:03 (Strzebiń Centrum 4:44 i 5:14, Koszęcin Rynek 4:53 i 5:23), w Lublińcu o 5:22 i 5:52, na zmiany od 5:30 i 6:00. Z Cieszowej, Hadry, Mochały i Chwostka pierwsza linia 3 jedzie wcześniej: z Lisowa 4:56, z Cieszowej 5:11, na Rynku 5:18 – przesiadka na linię 1 o 5:23. Z Bruśka pierwsza linia 2 też wcześniej: z Kalet 4:50, z Bruśka 5:03, na Rynku 5:17 – przesiadka na linię 1 o 5:23. Z Łaz wczesny kurs linii 4 o 5:00 (Strzebiń Stary 5:03, Strzebiń Szkoła 5:06, Strzebiń Centrum 5:07 – przesiadka na linię 1 o 5:14), a z Piłki linia 5 o 5:29 (Rusinowice PKP 5:24, Sadów 5:38–5:44, Lubliniec 5:52). Na 7:00 do Lublińca (6:22) dodatkowo z Cieszowej o 5:41 i z Bruśka o 5:34 – przesiadka na Rynku na linię 1 o 5:53.</li>
+<li><b>Linia 1 w szczytach co pół godziny</b> – w dni robocze dodatkowe kursy w połowie godziny: z Piasku 6:03, 7:03, 13:03, 14:03 i 15:03 (Strzebiń Centrum ok. :14, Koszęcin Rynek :23, Lubliniec :52), z Lublińca 6:03, 7:03, 8:03, 14:03, 15:03 i 16:03 (Koszęcin Rynek :30, Piasek :50). Do Lublińca na 7:00 i 8:00, z Lublińca zaraz po zmianie o 14:00.</li>
+<li><b>Weekend skromniej</b> – w sobotę linia 1 co 2 godziny jednym busem (z Piasku 7:33–21:33, z Lublińca 8:33–22:33). W niedzielę linia 1 pięć razy w każdą stronę (z Piasku od 10:33, z Lublińca od 11:33, ostatni 21:33), pozostałe linie na zamówienie.</li>
+<li><b>Nowa linia 5</b> – Koszęcin PKP – Rynek – Irki – Wierzbie – Rusinowice – Piłka – Sadów – Lubliniec PKP. Piłka i Rusinowice bez przesiadki do Lublińca (z Piłki 22 min) i do Koszęcina, a Sadów ma bus do Lublińca co ok. pół godziny. Co 2 godziny, w szczytach co godzinę; na stacji Koszęcin PKP czeka od :54 do :01 na pociągi.</li>
+<li><b>Linia 4 co godzinę</b> – Łazy – Strzebiń – Koszęcin PKP – Rynek przez cały dzień. W szczytach z przesiadką w Strzebiniu na linię 1 do Lublińca, poza szczytem 15 minut później, więc Strzebiń ma dwa różne odjazdy do Koszęcina w godzinie. W dni robocze ostatni z Rynku do Łaz o 22:18, w weekend o 20:18 (na zamówienie).</li>
+<li><b>Rzyce i Cieszowa</b> – linia 3 zatrzymuje się w Rzycach i z Koszęcina do Cieszowej jedzie co godzinę, ostatni kurs o 20:58 (dalej do Lisowa co 2 godziny, w szczytach co godzinę). Linia 5 zajeżdża do Rzyc Centrum.</li>
+<li><b>Linia 4 wieczorem</b> – w dni robocze z Rynku do Strzebinia i Łaz jeszcze o 21:18 i 22:18 (Strzebiń Centrum 21:39 i 22:39), żeby po pracy w Koszęcinie wrócić do domu. Przystanek „Płaszczymąka” bez dopisku.</li>
+<li><b>Linia 1 przez Psary w dni nauki</b> – przystanek Psary Główna (ok. 650 m do szkoły). Z Psar 6:01 i 7:01 (Koszęcin Rynek 6:23 i 7:23, Lubliniec 6:52 i 7:52) oraz 14:31 i 15:31 (Koszęcin 14:53 i 15:53, z przesiadkami do całej gminy). Do Psar z Koszęcina 7:00, 8:00, 15:30 i 16:30 (Psary 7:23, 8:23, 15:53 i 16:53).</li>
+<li><b>Nowe przystanki</b> – m.in. Strzebiń Centrum, Strzebiń Ligonia, Stary Strzebiń, Koszęcin Ligonia, Koszęcin Lubliniecka, Koszęcin Święta Trójca, Rusinowice Straż, przystanki w Sadowie i w Lublińcu, Brusiek Kościelna, Kalety Drutarnia i Kalety 1 Maja. Na żądanie: Bukowiec Katowicka, Prądy, Wierzbie Las, Cieszowa Północ; Kurzychowe jako opcja na kursy szkolne.</li>
+</ul>
+<p class="zm-h">Symulacja</p><ul>
+<li><b>Pociągi jadą swoim rozkładem</b> – każdy osobno, z prawdziwymi godzinami, także PKP Intercity. Kadr filmu obejmuje Herby i całą stację Kalety. Ciekawostka: POLREGIO 44312 jedzie z Lublińca przez Lisów do Herb Starych, tam zmienia kierunek i jedzie przez Boronów i Strzebiń do Tarnowskich Gór (Lubliniec 7:22 → Strzebiń 8:03).</li>
+<li><b>Nowy film z całego dnia</b> (4:30–22:00) i opis, <a href="#jak-liczona">jak liczona jest symulacja</a>.</li>
+</ul></div>
 </section>
+<nav class="dalej"><a href="#porownanie">← Dziś i w propozycji</a><a class="nx" href="#do-pobrania">Do pobrania →</a></nav>
+</div>
 
-<div class="warnbox"><b>Jeszcze raz: to nie jest aktualny rozkład jazdy.</b> Strona pokazuje proponowaną siatkę busów – propozycję mieszkańców.</div>
+<div class="panel" id="do-pobrania">
+<section>
+<h2>Do pobrania</h2>
+<div class="pob">
+<a href="dokumenty/siatka-busow-koszecin.pdf"><b>📄 Propozycja (PDF)</b><span>Cała propozycja: linie, rozkład, przesiadki i symulacja.</span></a>
+<a href="dokumenty/siatka-busow-koszecin-druk.pdf"><b>🖨️ Wersja do druku</b><span>Ta sama propozycja w układzie do wydruku.</span></a>
+<a href="dokumenty/schemat-linii.pdf"><b>🗺️ Schemat linii (PDF)</b><span>Schemat wszystkich linii do powiększenia lub wydruku.</span></a>
+<a href="https://github.com/Bacman88/widelki-koszecin"><b>💻 Kod i dane</b><span>Skrypty, rozkład i pliki symulacji na GitHubie.</span></a>
+</div>
+</section>
+<nav class="dalej"><a href="#co-nowego">← Co nowego</a></nav>
+</div>
+<a class="sister" href="https://rowerowy-strzebin.smart-ant.pl"><div class="ico">🚲</div><div><b>Drugi projekt: Rowerowy Strzebiń – HUB rowerowy</b><span>Propozycja oznakowania rowerowego Sołectwa Strzebiń: tabliczki kierunkowe, sieć węzłów, trasy pokazowe i mapa stanu dróg. Rower + bus + pociąg to razem dobry sposób na poruszanie się po gminie.</span></div></a>
 </main>
 <footer>
-Stronę prowadzi inicjatywa <b>Widełki Koszęcin</b>. Siatka busów to propozycja przygotowana przez Widełki Koszęcin i mieszkańców, do dyskusji – <b>to nie jest aktualny rozkład jazdy</b>. Czasy przejazdów są policzone, nie zmierzone – przed wdrożeniem wymagają sprawdzenia w terenie.<br>
+<b>Widełki Koszęcin</b> to grupa mieszkańców gminy Koszęcin – nie urząd ani przewoźnik. Nazwa nawiązuje do widełek czasowych: przesiadki między busami i pociągami mieszczą się w kilku minutach. Siatka busów to propozycja przygotowana przez Widełki Koszęcin i mieszkańców, do dyskusji – <b>to nie jest aktualny rozkład jazdy</b>. Czasy przejazdów są policzone, nie zmierzone – przed wdrożeniem wymagają sprawdzenia w terenie.<br>
 Kod i dane: <a href="https://github.com/Bacman88/widelki-koszecin">github.com/Bacman88/widelki-koszecin</a> · Facebook: <a href="https://www.facebook.com/profile.php?id=61596843062847" target="_blank" rel="noopener">Busy Koszęcin – propozycja połączeń</a> · Zobacz też: <a href="https://rowerowy-strzebin.smart-ant.pl">Rowerowy Strzebiń</a> (<a href="https://www.facebook.com/profile.php?id=61596715731745" target="_blank" rel="noopener">Facebook</a>) · Dane mapy © współtwórcy OpenStreetMap (ODbL)
 </footer>
 <div id="lb" role="dialog" aria-label="Powiększony schemat linii"><div class="bar"><span>Schemat – propozycja, nie obowiązuje</span><button type="button" onclick="zoom(-1)" aria-label="Pomniejsz">−</button><button type="button" onclick="zoom(1)" aria-label="Powiększ">+</button><button type="button" onclick="lupa(0)" aria-label="Zamknij">✕</button></div><div class="sc"><img src="schemat.svg" alt="Schemat proponowanych linii"></div></div>
@@ -403,6 +447,29 @@ var v=document.getElementById('filmv');v.poster='symulacja/'+filmNazwa(n)+'_kadr
 document.getElementById('filmopis').textContent=opis;}
 (function(){ if(!FILM_MOB) return; var v=document.getElementById('filmv'); if(!v) return;
   v.classList.add('pion'); v.poster='symulacja/film_pion_kadr.png'; v.src='symulacja/film_pion.mp4'; v.play().catch(function(){}); })();
+</script>
+<script>
+// zakładki: każda zmiana to wpis w historii, więc „wstecz” wraca do poprzedniej zakładki
+(function(){
+var P=[].slice.call(document.querySelectorAll('.panel')),T=[].slice.call(document.querySelectorAll('#spis a')),spis=document.getElementById('spis');
+if(!P.length)return;document.documentElement.classList.add('js');
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+function cel(h){h=(h||'').replace(/^#/,'');var S={"zmiany": "co-nowego", "finanse": "linie-i-wezel", "zdanie": "linie-i-wezel", "o-nas": "linie-i-wezel", "rower": "linie-i-wezel"};if(S[h])h=S[h];if(!h)return null;var e=document.getElementById(decodeURIComponent(h));if(!e)return null;var p=e.closest('.panel');return p?{p:p,e:e}:null}
+function pokaz(p){P.forEach(function(x){x.classList.toggle('on',x===p)});
+ T.forEach(function(a){var on=a.getAttribute('href')==='#'+p.id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','page');if(spis.scrollWidth>spis.clientWidth)spis.scrollLeft=a.parentNode.offsetLeft-spis.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});
+ var f=p.querySelector('iframe[data-src]');if(f&&f.getAttribute('src')!==f.dataset.src)f.src=f.dataset.src;
+ document.querySelectorAll('video').forEach(function(v){if(p.contains(v)){v.play().catch(function(){})}else v.pause()});}
+function przewin(c){if(c.e!==c.p){c.e.scrollIntoView();return}
+ var y=getComputedStyle(spis).position==='sticky'?c.p.getBoundingClientRect().top+scrollY-spis.offsetHeight-6:spis.getBoundingClientRect().top+scrollY-8;
+ window.scrollTo(0,Math.max(0,y));}
+function idz(h,przew){var c=cel(h)||{p:P[0],e:P[0]};pokaz(c.p);if(przew&&(cel(h)||scrollY>spis.offsetTop))przewin(c);}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;var h=a.getAttribute('href'),c=cel(h);if(!c)return;
+ e.preventDefault();if(location.hash!==h)history.pushState(null,'',h);pokaz(c.p);przewin(c);});
+window.addEventListener('popstate',function(){idz(location.hash,true)});
+window.addEventListener('hashchange',function(){idz(location.hash,true)});
+idz(location.hash,!!location.hash);
+// stare adresy (#rano, #mapa, #zmiany…) prowadzą do właściwej zakładki
+})();
 </script>
 <!-- ankieta: stały przycisk w prawym dolnym rogu -->
 <style>
