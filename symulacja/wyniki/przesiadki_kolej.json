@@ -73,7 +73,7 @@
     {
      "pociag_przyjazd": "18:09",
      "bus_odjazd": "18:26",
-     "bus_przyjazd": "18:05"
+     "bus_przyjazd": "18:04"
     },
     {
      "pociag_przyjazd": "19:10",
@@ -175,7 +175,7 @@
     {
      "pociag_przyjazd": "18:12",
      "bus_odjazd": "18:26",
-     "bus_przyjazd": "18:05"
+     "bus_przyjazd": "18:04"
     },
     {
      "pociag_przyjazd": "18:56",
@@ -306,7 +306,7 @@
   "w stronę Herb (Wieluń, Chorzew)": {
    "pociagow": 18,
    "z_pociagu_na_busa": 16,
-   "z_busa_na_pociag": 8,
+   "z_busa_na_pociag": 9,
    "szczegoly": [
     {
      "pociag_przyjazd": "5:40",
@@ -336,7 +336,7 @@
     {
      "pociag_przyjazd": "9:35",
      "bus_odjazd": "9:39",
-     "bus_przyjazd": null
+     "bus_przyjazd": "9:35"
     },
     {
      "pociag_przyjazd": "11:43",
@@ -356,7 +356,7 @@
     {
      "pociag_przyjazd": "14:35",
      "bus_odjazd": "14:41",
-     "bus_przyjazd": "14:20"
+     "bus_przyjazd": "14:19"
     },
     {
      "pociag_przyjazd": "14:46",
@@ -621,7 +621,7 @@
     {
      "pociag_przyjazd": "14:45",
      "bus_odjazd": null,
-     "bus_przyjazd": "14:39"
+     "bus_przyjazd": "14:38"
     },
     {
      "pociag_przyjazd": "16:19",
@@ -631,7 +631,7 @@
     {
      "pociag_przyjazd": "16:42",
      "bus_odjazd": null,
-     "bus_przyjazd": "16:39"
+     "bus_przyjazd": "16:38"
     },
     {
      "pociag_przyjazd": "17:18",
@@ -708,12 +708,12 @@
     {
      "pociag_przyjazd": "14:40",
      "bus_odjazd": null,
-     "bus_przyjazd": "14:39"
+     "bus_przyjazd": "14:38"
     },
     {
      "pociag_przyjazd": "14:52",
      "bus_odjazd": null,
-     "bus_przyjazd": "14:39"
+     "bus_przyjazd": "14:38"
     },
     {
      "pociag_przyjazd": "15:51",
@@ -756,22 +756,22 @@
  "Rusinowice": {
   "w stronę Kalet / Tarnowskich Gór": {
    "pociagow": 19,
-   "z_pociagu_na_busa": 14,
+   "z_pociagu_na_busa": 11,
    "z_busa_na_pociag": 2,
    "szczegoly": [
     {
      "pociag_przyjazd": "4:56",
-     "bus_odjazd": "5:11",
+     "bus_odjazd": null,
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "5:41",
      "bus_odjazd": null,
-     "bus_przyjazd": "5:32"
+     "bus_przyjazd": "5:33"
     },
     {
      "pociag_przyjazd": "6:58",
-     "bus_odjazd": "7:11",
+     "bus_odjazd": "7:16",
      "bus_przyjazd": null
     },
     {
@@ -781,7 +781,7 @@
     },
     {
      "pociag_przyjazd": "9:07",
-     "bus_odjazd": "9:11",
+     "bus_odjazd": "9:17",
      "bus_przyjazd": null
     },
     {
@@ -791,52 +791,52 @@
     },
     {
      "pociag_przyjazd": "10:58",
-     "bus_odjazd": "11:12",
+     "bus_odjazd": "11:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "12:01",
-     "bus_odjazd": "12:17",
+     "bus_odjazd": "12:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "12:49",
      "bus_odjazd": null,
-     "bus_przyjazd": "12:35"
+     "bus_przyjazd": "12:31"
     },
     {
      "pociag_przyjazd": "14:02",
-     "bus_odjazd": "14:11",
+     "bus_odjazd": "14:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "14:55",
-     "bus_odjazd": "15:12",
+     "bus_odjazd": null,
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "15:55",
-     "bus_odjazd": "16:11",
+     "bus_odjazd": null,
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "16:57",
-     "bus_odjazd": "17:12",
+     "bus_odjazd": "17:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "18:04",
-     "bus_odjazd": "18:11",
+     "bus_odjazd": "18:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "19:05",
-     "bus_odjazd": "19:13",
+     "bus_odjazd": "19:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "19:58",
-     "bus_odjazd": "20:17",
+     "bus_odjazd": "20:16",
      "bus_przyjazd": null
     },
     {
@@ -859,21 +859,21 @@
   "w stronę Lublińca": {
    "pociagow": 19,
    "z_pociagu_na_busa": 16,
-   "z_busa_na_pociag": 4,
+   "z_busa_na_pociag": 2,
    "szczegoly": [
     {
      "pociag_przyjazd": "5:21",
-     "bus_odjazd": "5:26",
-     "bus_przyjazd": "5:10"
+     "bus_odjazd": "5:25",
+     "bus_przyjazd": "5:16"
     },
     {
      "pociag_przyjazd": "6:15",
-     "bus_odjazd": "6:27",
-     "bus_przyjazd": "6:11"
+     "bus_odjazd": "6:31",
+     "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "7:01",
-     "bus_odjazd": "7:11",
+     "bus_odjazd": "7:16",
      "bus_przyjazd": null
     },
     {
@@ -883,7 +883,7 @@
     },
     {
      "pociag_przyjazd": "9:01",
-     "bus_odjazd": "9:11",
+     "bus_odjazd": "9:17",
      "bus_przyjazd": null
     },
     {
@@ -893,22 +893,22 @@
     },
     {
      "pociag_przyjazd": "11:09",
-     "bus_odjazd": "11:27",
+     "bus_odjazd": "11:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "12:07",
-     "bus_odjazd": "12:17",
+     "bus_odjazd": "12:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "13:01",
-     "bus_odjazd": "13:11",
+     "bus_odjazd": "13:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "14:11",
-     "bus_odjazd": "14:17",
+     "bus_odjazd": "14:16",
      "bus_przyjazd": null
     },
     {
@@ -918,27 +918,27 @@
     },
     {
      "pociag_przyjazd": "16:11",
-     "bus_odjazd": "16:17",
+     "bus_odjazd": "16:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "17:07",
-     "bus_odjazd": "17:12",
+     "bus_odjazd": "17:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "18:17",
-     "bus_odjazd": "18:26",
-     "bus_przyjazd": "18:11"
+     "bus_odjazd": "18:30",
+     "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "19:01",
-     "bus_odjazd": "19:13",
+     "bus_odjazd": "19:16",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "20:19",
-     "bus_odjazd": "20:35",
+     "bus_odjazd": "20:31",
      "bus_przyjazd": "20:16"
     },
     {
@@ -963,42 +963,42 @@
   "w stronę Kalet / Tarnowskich Gór": {
    "pociagow": 19,
    "z_pociagu_na_busa": 18,
-   "z_busa_na_pociag": 15,
+   "z_busa_na_pociag": 14,
    "szczegoly": [
     {
      "pociag_przyjazd": "4:52",
-     "bus_odjazd": "5:00",
+     "bus_odjazd": "5:05",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "5:37",
-     "bus_odjazd": "5:44",
+     "bus_odjazd": "5:45",
      "bus_przyjazd": "5:32"
     },
     {
      "pociag_przyjazd": "6:54",
-     "bus_odjazd": "7:00",
-     "bus_przyjazd": "6:47"
+     "bus_odjazd": "7:03",
+     "bus_przyjazd": "6:44"
     },
     {
      "pociag_przyjazd": "7:58",
      "bus_odjazd": "8:03",
-     "bus_przyjazd": "7:46"
+     "bus_przyjazd": "7:43"
     },
     {
      "pociag_przyjazd": "9:03",
      "bus_odjazd": "9:09",
-     "bus_przyjazd": "8:59"
+     "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "10:01",
-     "bus_odjazd": "10:09",
+     "bus_odjazd": "10:08",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "10:54",
-     "bus_odjazd": "11:00",
-     "bus_przyjazd": "10:47"
+     "bus_odjazd": "11:05",
+     "bus_przyjazd": "10:43"
     },
     {
      "pociag_przyjazd": "11:57",
@@ -1007,7 +1007,7 @@
     },
     {
      "pociag_przyjazd": "12:45",
-     "bus_odjazd": "13:00",
+     "bus_odjazd": "13:05",
      "bus_przyjazd": "12:32"
     },
     {
@@ -1017,38 +1017,38 @@
     },
     {
      "pociag_przyjazd": "14:51",
-     "bus_odjazd": "15:00",
-     "bus_przyjazd": "14:39"
+     "bus_odjazd": "15:03",
+     "bus_przyjazd": "14:42"
     },
     {
      "pociag_przyjazd": "15:51",
-     "bus_odjazd": "16:00",
-     "bus_przyjazd": "15:46"
+     "bus_odjazd": "16:03",
+     "bus_przyjazd": "15:43"
     },
     {
      "pociag_przyjazd": "16:53",
-     "bus_odjazd": "17:00",
-     "bus_przyjazd": "16:48"
+     "bus_odjazd": "17:05",
+     "bus_przyjazd": "16:43"
     },
     {
      "pociag_przyjazd": "18:00",
-     "bus_odjazd": "18:09",
-     "bus_przyjazd": "17:46"
+     "bus_odjazd": "18:05",
+     "bus_przyjazd": "17:43"
     },
     {
      "pociag_przyjazd": "19:01",
-     "bus_odjazd": "19:09",
-     "bus_przyjazd": "18:47"
+     "bus_odjazd": "19:05",
+     "bus_przyjazd": "18:42"
     },
     {
      "pociag_przyjazd": "19:54",
      "bus_odjazd": "20:12",
-     "bus_przyjazd": "19:46"
+     "bus_przyjazd": "19:43"
     },
     {
      "pociag_przyjazd": "20:54",
      "bus_odjazd": "21:09",
-     "bus_przyjazd": "20:47"
+     "bus_przyjazd": "20:42"
     },
     {
      "pociag_przyjazd": "21:35",
@@ -1070,16 +1070,16 @@
     {
      "pociag_przyjazd": "6:06",
      "bus_odjazd": "6:12",
-     "bus_przyjazd": "6:02"
+     "bus_przyjazd": "6:04"
     },
     {
      "pociag_przyjazd": "7:06",
-     "bus_odjazd": "7:10",
-     "bus_przyjazd": "7:02"
+     "bus_odjazd": "7:09",
+     "bus_przyjazd": "7:04"
     },
     {
      "pociag_przyjazd": "8:32",
-     "bus_odjazd": "8:47",
+     "bus_odjazd": "8:43",
      "bus_przyjazd": null
     },
     {
@@ -1114,8 +1114,8 @@
     },
     {
      "pociag_przyjazd": "18:54",
-     "bus_odjazd": "19:00",
-     "bus_przyjazd": "18:47"
+     "bus_odjazd": "19:05",
+     "bus_przyjazd": "18:42"
     },
     {
      "pociag_przyjazd": "20:20",
@@ -1141,23 +1141,23 @@
   },
   "w stronę Częstochowy": {
    "pociagow": 14,
-   "z_pociagu_na_busa": 13,
+   "z_pociagu_na_busa": 11,
    "z_busa_na_pociag": 11,
    "szczegoly": [
     {
      "pociag_przyjazd": "4:41",
-     "bus_odjazd": "5:00",
+     "bus_odjazd": null,
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "5:38",
-     "bus_odjazd": "5:44",
+     "bus_odjazd": "5:45",
      "bus_przyjazd": "5:32"
     },
     {
      "pociag_przyjazd": "6:51",
-     "bus_odjazd": "7:00",
-     "bus_przyjazd": "6:47"
+     "bus_odjazd": "7:03",
+     "bus_przyjazd": "6:44"
     },
     {
      "pociag_przyjazd": "7:21",
@@ -1166,17 +1166,17 @@
     },
     {
      "pociag_przyjazd": "8:57",
-     "bus_odjazd": "9:09",
-     "bus_przyjazd": "8:47"
+     "bus_odjazd": "9:05",
+     "bus_przyjazd": "8:43"
     },
     {
      "pociag_przyjazd": "10:34",
-     "bus_odjazd": "10:47",
+     "bus_odjazd": "10:43",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "12:38",
-     "bus_odjazd": "12:47",
+     "bus_odjazd": "12:44",
      "bus_przyjazd": "12:32"
     },
     {
@@ -1186,27 +1186,27 @@
     },
     {
      "pociag_przyjazd": "15:38",
-     "bus_odjazd": "15:46",
+     "bus_odjazd": "15:44",
      "bus_przyjazd": "15:32"
     },
     {
      "pociag_przyjazd": "16:35",
-     "bus_odjazd": "16:49",
+     "bus_odjazd": "16:43",
      "bus_przyjazd": "16:32"
     },
     {
      "pociag_przyjazd": "17:34",
-     "bus_odjazd": "17:46",
+     "bus_odjazd": "17:43",
      "bus_przyjazd": null
     },
     {
      "pociag_przyjazd": "19:36",
-     "bus_odjazd": "19:47",
+     "bus_odjazd": "19:43",
      "bus_przyjazd": "19:32"
     },
     {
      "pociag_przyjazd": "20:42",
-     "bus_odjazd": "20:48",
+     "bus_odjazd": null,
      "bus_przyjazd": "20:32"
     },
     {

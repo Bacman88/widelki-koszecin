@@ -157,7 +157,7 @@ for dz in ('wd', 'sat', 'sun'):
         v['trips'] = [tr for tr in v['trips'] if tr[0][0] < 20*60+30]
 # linia 5: przesunięcie kursów (L5_SA – z Lublińca do Koszęcina, L5_SB – z Koszęcina do Lublińca), np. dłuższy postój na Koszęcinie PKP
 _sA=int(os.environ.get('L5_SA',0))
-_sB=int(os.environ.get('L5_SB',3))   # 28.11.2026: 8 → 3 – objazd przez Rzyce Centrum (+5 min) zjada część postoju na Koszęcin PKP (:54–:01); Lubliniec nadal :55, 2 busy
+_sB=int(os.environ.get('L5_SB',3))   # 30.11.2026: bez objazdu do Rzyc Centrum (Rzyce: Irki przy DW 906 i linia 3) – odjazd z Koszęcina PKP dalej :01, w Lublińcu wcześniej
 for dz in ND:
     for name, v in tt['5'][dz].items():
         s_=_sA if v['stops'][0]=='Lubliniec PKP' else _sB

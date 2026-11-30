@@ -10,13 +10,13 @@
    "kursy": 24,
    "plan": 49.8,
    "symulacja": 37.5,
-   "maks_spoznienie": 0.2
+   "maks_spoznienie": 0.4
   },
   "L2 Boronów": {
    "kursy": 8,
    "plan": 53.0,
-   "symulacja": 43.6,
-   "maks_spoznienie": 0.1
+   "symulacja": 43.7,
+   "maks_spoznienie": 0
   },
   "L2 KaletyPKP": {
    "kursy": 11,
@@ -27,7 +27,7 @@
   "L2 KoszęcinRyn": {
    "kursy": 2,
    "plan": 27.0,
-   "symulacja": 17.6,
+   "symulacja": 17.7,
    "maks_spoznienie": 0
   },
   "L3 Cieszowa": {
@@ -51,13 +51,13 @@
   "L4 KoszęcinRyn": {
    "kursy": 16,
    "plan": 28.0,
-   "symulacja": 27.2,
-   "maks_spoznienie": 0.1
+   "symulacja": 27.1,
+   "maks_spoznienie": 0.2
   },
   "L4 StrzebińCen": {
    "kursy": 1,
    "plan": 7.0,
-   "symulacja": 5.9,
+   "symulacja": 6.0,
    "maks_spoznienie": 0
   },
   "L4 Łazy": {
@@ -68,20 +68,20 @@
   },
   "L5 KoszęcinPKP": {
    "kursy": 12,
-   "plan": 54.0,
-   "symulacja": 46.5,
-   "maks_spoznienie": 0.3
+   "plan": 49.0,
+   "symulacja": 42.5,
+   "maks_spoznienie": 0.2
   },
   "L5 LubliniecPK": {
    "kursy": 12,
-   "plan": 54.0,
-   "symulacja": 52.5,
+   "plan": 49.0,
+   "symulacja": 47.5,
    "maks_spoznienie": 0
   },
   "L5 RusinowiceP": {
    "kursy": 1,
-   "plan": 28.0,
-   "symulacja": 20.4,
+   "plan": 27.0,
+   "symulacja": 20.5,
    "maks_spoznienie": 0
   }
  },
@@ -90,21 +90,21 @@
    "kurs": "L1_Piasek_00_273",
    "odjazd": "4:33",
    "plan_min": 49.0,
-   "symulacja_min": 35.7,
+   "symulacja_min": 35.6,
    "maks_spoznienie_min": 0.0
   },
   {
    "kurs": "L2_KaletyPKP_00_290",
    "odjazd": "4:50",
    "plan_min": 53.0,
-   "symulacja_min": 36.4,
+   "symulacja_min": 36.2,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L3_LisówPKP_00_296",
    "odjazd": "4:56",
    "plan_min": 27.0,
-   "symulacja_min": 25.5,
+   "symulacja_min": 25.4,
    "maks_spoznienie_min": 0
   },
   {
@@ -112,27 +112,27 @@
    "odjazd": "5:00",
    "plan_min": 7.0,
    "symulacja_min": 5.8,
-   "maks_spoznienie_min": 0
-  },
-  {
-   "kurs": "L5_LubliniecPK_00_300",
-   "odjazd": "5:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
+   "maks_spoznienie_min": 0.0
   },
   {
    "kurs": "L1_Piasek_01_303",
    "odjazd": "5:03",
    "plan_min": 49.0,
-   "symulacja_min": 36.6,
+   "symulacja_min": 35.7,
    "maks_spoznienie_min": 0.1
+  },
+  {
+   "kurs": "L5_LubliniecPK_00_305",
+   "odjazd": "5:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.7,
+   "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_StrzebińCen_00_310",
    "odjazd": "5:10",
    "plan_min": 7.0,
-   "symulacja_min": 5.9,
+   "symulacja_min": 6.0,
    "maks_spoznienie_min": 0
   },
   {
@@ -143,10 +143,10 @@
    "maks_spoznienie_min": 0.1
   },
   {
-   "kurs": "L5_RusinowiceP_00_324",
-   "odjazd": "5:24",
-   "plan_min": 28.0,
-   "symulacja_min": 20.4,
+   "kurs": "L5_RusinowiceP_00_325",
+   "odjazd": "5:25",
+   "plan_min": 27.0,
+   "symulacja_min": 20.5,
    "maks_spoznienie_min": 0
   },
   {
@@ -160,7 +160,7 @@
    "kurs": "L1_LubliniecPK_00_333",
    "odjazd": "5:33",
    "plan_min": 49.0,
-   "symulacja_min": 46.0,
+   "symulacja_min": 45.9,
    "maks_spoznienie_min": 0
   },
   {
@@ -195,7 +195,7 @@
    "kurs": "L1_Piasek_00_358",
    "odjazd": "5:58",
    "plan_min": 54.0,
-   "symulacja_min": 41.9,
+   "symulacja_min": 42.0,
    "maks_spoznienie_min": 0.1
   },
   {
@@ -206,32 +206,32 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_01_360",
-   "odjazd": "6:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_00_361",
    "odjazd": "6:01",
-   "plan_min": 54.0,
-   "symulacja_min": 46.4,
+   "plan_min": 49.0,
+   "symulacja_min": 43.3,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L1_LubliniecPK_01_363",
    "odjazd": "6:03",
    "plan_min": 49.0,
-   "symulacja_min": 45.7,
+   "symulacja_min": 46.0,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_00_363",
    "odjazd": "6:03",
    "plan_min": 28.0,
-   "symulacja_min": 27.3,
+   "symulacja_min": 27.1,
    "maks_spoznienie_min": 0.1
+  },
+  {
+   "kurs": "L5_LubliniecPK_01_365",
+   "odjazd": "6:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.4,
+   "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KaletyPKP_01_382",
@@ -244,21 +244,21 @@
    "kurs": "L3_LisówPKP_01_388",
    "odjazd": "6:28",
    "plan_min": 27.0,
-   "symulacja_min": 25.4,
+   "symulacja_min": 25.5,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_LubliniecPK_00_393",
    "odjazd": "6:33",
    "plan_min": 54.0,
-   "symulacja_min": 49.9,
+   "symulacja_min": 50.1,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_03_393",
    "odjazd": "6:33",
    "plan_min": 49.0,
-   "symulacja_min": 36.7,
+   "symulacja_min": 36.6,
    "maks_spoznienie_min": 0.1
   },
   {
@@ -279,50 +279,50 @@
    "kurs": "L1_Piasek_01_418",
    "odjazd": "6:58",
    "plan_min": 54.0,
-   "symulacja_min": 41.6,
+   "symulacja_min": 41.7,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L3_KoszęcinPKP_01_418",
    "odjazd": "6:58",
    "plan_min": 27.0,
-   "symulacja_min": 20.0,
-   "maks_spoznienie_min": 0
-  },
-  {
-   "kurs": "L5_LubliniecPK_02_420",
-   "odjazd": "7:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
+   "symulacja_min": 19.8,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L5_KoszęcinPKP_01_421",
    "odjazd": "7:01",
-   "plan_min": 54.0,
-   "symulacja_min": 45.5,
-   "maks_spoznienie_min": 0.0
+   "plan_min": 49.0,
+   "symulacja_min": 42.4,
+   "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L1_LubliniecPK_02_423",
    "odjazd": "7:03",
    "plan_min": 49.0,
-   "symulacja_min": 45.6,
+   "symulacja_min": 45.5,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_01_423",
    "odjazd": "7:03",
    "plan_min": 28.0,
-   "symulacja_min": 27.1,
+   "symulacja_min": 26.7,
+   "maks_spoznienie_min": 0
+  },
+  {
+   "kurs": "L5_LubliniecPK_02_425",
+   "odjazd": "7:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.4,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KaletyPKP_01_442",
    "odjazd": "7:22",
    "plan_min": 53.0,
-   "symulacja_min": 49.0,
-   "maks_spoznienie_min": 0.0
+   "symulacja_min": 48.9,
+   "maks_spoznienie_min": 0.4
   },
   {
    "kurs": "L3_LisówPKP_02_448",
@@ -335,14 +335,14 @@
    "kurs": "L1_LubliniecPK_01_453",
    "odjazd": "7:33",
    "plan_min": 54.0,
-   "symulacja_min": 49.0,
+   "symulacja_min": 49.2,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_04_453",
    "odjazd": "7:33",
    "plan_min": 49.0,
-   "symulacja_min": 38.8,
+   "symulacja_min": 38.9,
    "maks_spoznienie_min": 0.1
   },
   {
@@ -356,21 +356,21 @@
    "kurs": "L3_KoszęcinPKP_01_478",
    "odjazd": "7:58",
    "plan_min": 12.0,
-   "symulacja_min": 9.6,
+   "symulacja_min": 9.7,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L5_KoszęcinPKP_02_481",
    "odjazd": "8:01",
-   "plan_min": 54.0,
-   "symulacja_min": 46.6,
-   "maks_spoznienie_min": 0.3
+   "plan_min": 49.0,
+   "symulacja_min": 42.6,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L1_LubliniecPK_03_483",
    "odjazd": "8:03",
    "plan_min": 49.0,
-   "symulacja_min": 45.9,
+   "symulacja_min": 45.7,
    "maks_spoznienie_min": 0
   },
   {
@@ -391,7 +391,7 @@
    "kurs": "L1_Piasek_05_513",
    "odjazd": "8:33",
    "plan_min": 49.0,
-   "symulacja_min": 35.7,
+   "symulacja_min": 35.8,
    "maks_spoznienie_min": 0.1
   },
   {
@@ -405,7 +405,7 @@
    "kurs": "L3_Cieszowa_01_523",
    "odjazd": "8:43",
    "plan_min": 12.0,
-   "symulacja_min": 10.4,
+   "symulacja_min": 10.3,
    "maks_spoznienie_min": 0
   },
   {
@@ -423,10 +423,10 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_03_540",
-   "odjazd": "9:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.6,
+   "kurs": "L5_LubliniecPK_03_545",
+   "odjazd": "9:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.6,
    "maks_spoznienie_min": 0
   },
   {
@@ -440,8 +440,8 @@
    "kurs": "L2_KaletyPKP_02_562",
    "odjazd": "9:22",
    "plan_min": 53.0,
-   "symulacja_min": 49.5,
-   "maks_spoznienie_min": 0.1
+   "symulacja_min": 49.7,
+   "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L3_LisówPKP_03_568",
@@ -461,7 +461,7 @@
    "kurs": "L1_Piasek_06_573",
    "odjazd": "9:33",
    "plan_min": 49.0,
-   "symulacja_min": 35.8,
+   "symulacja_min": 35.5,
    "maks_spoznienie_min": 0.0
   },
   {
@@ -475,14 +475,14 @@
    "kurs": "L3_KoszęcinPKP_02_598",
    "odjazd": "9:58",
    "plan_min": 12.0,
-   "symulacja_min": 9.7,
+   "symulacja_min": 9.9,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L5_KoszęcinPKP_03_601",
    "odjazd": "10:01",
-   "plan_min": 54.0,
-   "symulacja_min": 46.6,
+   "plan_min": 49.0,
+   "symulacja_min": 42.6,
    "maks_spoznienie_min": 0.1
   },
   {
@@ -503,14 +503,14 @@
    "kurs": "L1_Piasek_07_633",
    "odjazd": "10:33",
    "plan_min": 49.0,
-   "symulacja_min": 36.5,
+   "symulacja_min": 36.1,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L2_Boronów_02_637",
    "odjazd": "10:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.4,
+   "symulacja_min": 43.5,
    "maks_spoznienie_min": 0
   },
   {
@@ -531,35 +531,35 @@
    "kurs": "L3_KoszęcinPKP_03_658",
    "odjazd": "10:58",
    "plan_min": 27.0,
-   "symulacja_min": 18.9,
+   "symulacja_min": 19.0,
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_04_660",
-   "odjazd": "11:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
+   "kurs": "L5_LubliniecPK_04_665",
+   "odjazd": "11:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.5,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_05_678",
    "odjazd": "11:18",
    "plan_min": 28.0,
-   "symulacja_min": 27.5,
+   "symulacja_min": 27.4,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KaletyPKP_03_682",
    "odjazd": "11:22",
    "plan_min": 53.0,
-   "symulacja_min": 49.5,
-   "maks_spoznienie_min": 0.4
+   "symulacja_min": 49.4,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L3_LisówPKP_04_688",
    "odjazd": "11:28",
    "plan_min": 27.0,
-   "symulacja_min": 25.6,
+   "symulacja_min": 25.5,
    "maks_spoznienie_min": 0
   },
   {
@@ -587,42 +587,42 @@
    "kurs": "L3_KoszęcinPKP_03_718",
    "odjazd": "11:58",
    "plan_min": 12.0,
-   "symulacja_min": 9.7,
+   "symulacja_min": 9.8,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L5_KoszęcinPKP_04_721",
    "odjazd": "12:01",
-   "plan_min": 54.0,
-   "symulacja_min": 46.4,
-   "maks_spoznienie_min": 0.0
+   "plan_min": 49.0,
+   "symulacja_min": 43.2,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_KoszęcinRyn_06_738",
    "odjazd": "12:18",
    "plan_min": 28.0,
-   "symulacja_min": 27.2,
-   "maks_spoznienie_min": 0.0
+   "symulacja_min": 27.4,
+   "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L1_LubliniecPK_08_753",
    "odjazd": "12:33",
    "plan_min": 49.0,
-   "symulacja_min": 45.6,
+   "symulacja_min": 45.7,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_09_753",
    "odjazd": "12:33",
    "plan_min": 49.0,
-   "symulacja_min": 36.2,
+   "symulacja_min": 36.4,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L2_Boronów_03_757",
    "odjazd": "12:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.5,
+   "symulacja_min": 43.7,
    "maks_spoznienie_min": 0
   },
   {
@@ -636,35 +636,35 @@
    "kurs": "L3_KoszęcinPKP_04_778",
    "odjazd": "12:58",
    "plan_min": 27.0,
-   "symulacja_min": 19.4,
-   "maks_spoznienie_min": 0
-  },
-  {
-   "kurs": "L5_LubliniecPK_05_780",
-   "odjazd": "13:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.3,
+   "symulacja_min": 19.3,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_10_783",
    "odjazd": "13:03",
    "plan_min": 49.0,
-   "symulacja_min": 35.7,
-   "maks_spoznienie_min": 0.1
+   "symulacja_min": 35.5,
+   "maks_spoznienie_min": 0.0
+  },
+  {
+   "kurs": "L5_LubliniecPK_05_785",
+   "odjazd": "13:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.5,
+   "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KaletyPKP_04_802",
    "odjazd": "13:22",
    "plan_min": 53.0,
-   "symulacja_min": 49.3,
+   "symulacja_min": 49.2,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L3_LisówPKP_05_808",
    "odjazd": "13:28",
    "plan_min": 27.0,
-   "symulacja_min": 25.5,
+   "symulacja_min": 25.4,
    "maks_spoznienie_min": 0
   },
   {
@@ -678,8 +678,8 @@
    "kurs": "L1_Piasek_11_813",
    "odjazd": "13:33",
    "plan_min": 49.0,
-   "symulacja_min": 35.3,
-   "maks_spoznienie_min": 0
+   "symulacja_min": 35.4,
+   "maks_spoznienie_min": 0.0
   },
   {
    "kurs": "L4_Łazy_07_814",
@@ -696,38 +696,38 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_06_840",
-   "odjazd": "14:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_05_841",
    "odjazd": "14:01",
-   "plan_min": 54.0,
-   "symulacja_min": 48.9,
-   "maks_spoznienie_min": 0.2
+   "plan_min": 49.0,
+   "symulacja_min": 41.9,
+   "maks_spoznienie_min": 0.0
   },
   {
    "kurs": "L1_LubliniecPK_10_843",
    "odjazd": "14:03",
    "plan_min": 49.0,
-   "symulacja_min": 46.3,
+   "symulacja_min": 46.2,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_12_843",
    "odjazd": "14:03",
    "plan_min": 49.0,
-   "symulacja_min": 36.1,
+   "symulacja_min": 36.0,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_KoszęcinRyn_07_843",
    "odjazd": "14:03",
    "plan_min": 28.0,
-   "symulacja_min": 27.4,
+   "symulacja_min": 27.1,
+   "maks_spoznienie_min": 0
+  },
+  {
+   "kurs": "L5_LubliniecPK_06_845",
+   "odjazd": "14:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.5,
    "maks_spoznienie_min": 0
   },
   {
@@ -756,13 +756,13 @@
    "odjazd": "14:34",
    "plan_min": 24.0,
    "symulacja_min": 22.5,
-   "maks_spoznienie_min": 0.1
+   "maks_spoznienie_min": 0.0
   },
   {
    "kurs": "L2_Boronów_04_877",
    "odjazd": "14:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.6,
+   "symulacja_min": 43.7,
    "maks_spoznienie_min": 0
   },
   {
@@ -773,32 +773,25 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_07_900",
-   "odjazd": "15:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.3,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_06_901",
    "odjazd": "15:01",
-   "plan_min": 54.0,
-   "symulacja_min": 45.6,
-   "maks_spoznienie_min": 0.1
+   "plan_min": 49.0,
+   "symulacja_min": 42.9,
+   "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L1_LubliniecPK_02_903",
    "odjazd": "15:03",
    "plan_min": 54.0,
-   "symulacja_min": 48.9,
+   "symulacja_min": 48.8,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_13_903",
    "odjazd": "15:03",
    "plan_min": 49.0,
-   "symulacja_min": 36.2,
-   "maks_spoznienie_min": 0.1
+   "symulacja_min": 36.1,
+   "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L4_KoszęcinRyn_08_903",
@@ -808,18 +801,25 @@
    "maks_spoznienie_min": 0
   },
   {
+   "kurs": "L5_LubliniecPK_07_905",
+   "odjazd": "15:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.5,
+   "maks_spoznienie_min": 0
+  },
+  {
    "kurs": "L2_KaletyPKP_05_922",
    "odjazd": "15:22",
    "plan_min": 53.0,
    "symulacja_min": 49.2,
-   "maks_spoznienie_min": 0.2
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L1_Piasek_03_928",
    "odjazd": "15:28",
    "plan_min": 54.0,
    "symulacja_min": 43.9,
-   "maks_spoznienie_min": 0.1
+   "maks_spoznienie_min": 0.4
   },
   {
    "kurs": "L3_LisówPKP_07_928",
@@ -850,38 +850,38 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_08_960",
-   "odjazd": "16:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_07_961",
    "odjazd": "16:01",
-   "plan_min": 54.0,
-   "symulacja_min": 47.9,
+   "plan_min": 49.0,
+   "symulacja_min": 42.3,
    "maks_spoznienie_min": 0.2
   },
   {
    "kurs": "L1_LubliniecPK_03_963",
    "odjazd": "16:03",
    "plan_min": 54.0,
-   "symulacja_min": 50.1,
+   "symulacja_min": 49.6,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KoszęcinRyn_01_963",
    "odjazd": "16:03",
    "plan_min": 27.0,
-   "symulacja_min": 17.5,
+   "symulacja_min": 17.7,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_09_963",
    "odjazd": "16:03",
    "plan_min": 28.0,
-   "symulacja_min": 27.1,
+   "symulacja_min": 26.9,
+   "maks_spoznienie_min": 0
+  },
+  {
+   "kurs": "L5_LubliniecPK_08_965",
+   "odjazd": "16:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.4,
    "maks_spoznienie_min": 0
   },
   {
@@ -895,28 +895,28 @@
    "kurs": "L1_Piasek_14_993",
    "odjazd": "16:33",
    "plan_min": 49.0,
-   "symulacja_min": 36.5,
+   "symulacja_min": 36.4,
    "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_Łazy_10_994",
    "odjazd": "16:34",
    "plan_min": 24.0,
-   "symulacja_min": 22.6,
+   "symulacja_min": 22.4,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_Boronów_05_997",
    "odjazd": "16:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.5,
-   "maks_spoznienie_min": 0.1
+   "symulacja_min": 43.9,
+   "maks_spoznienie_min": 0
   },
   {
    "kurs": "L3_Cieszowa_04_1003",
    "odjazd": "16:43",
    "plan_min": 12.0,
-   "symulacja_min": 10.4,
+   "symulacja_min": 10.5,
    "maks_spoznienie_min": 0
   },
   {
@@ -927,24 +927,24 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_09_1020",
-   "odjazd": "17:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_08_1021",
    "odjazd": "17:01",
-   "plan_min": 54.0,
-   "symulacja_min": 45.6,
-   "maks_spoznienie_min": 0.2
+   "plan_min": 49.0,
+   "symulacja_min": 42.5,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_KoszęcinRyn_10_1023",
    "odjazd": "17:03",
    "plan_min": 28.0,
-   "symulacja_min": 27.0,
+   "symulacja_min": 26.9,
+   "maks_spoznienie_min": 0
+  },
+  {
+   "kurs": "L5_LubliniecPK_09_1025",
+   "odjazd": "17:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.4,
    "maks_spoznienie_min": 0
   },
   {
@@ -958,22 +958,22 @@
    "kurs": "L3_LisówPKP_08_1048",
    "odjazd": "17:28",
    "plan_min": 27.0,
-   "symulacja_min": 25.4,
+   "symulacja_min": 25.3,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_LubliniecPK_14_1053",
    "odjazd": "17:33",
    "plan_min": 49.0,
-   "symulacja_min": 45.6,
+   "symulacja_min": 45.7,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L1_Piasek_15_1053",
    "odjazd": "17:33",
    "plan_min": 49.0,
-   "symulacja_min": 35.9,
-   "maks_spoznienie_min": 0.0
+   "symulacja_min": 35.6,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_Łazy_11_1069",
@@ -986,22 +986,22 @@
    "kurs": "L3_KoszęcinPKP_05_1078",
    "odjazd": "17:58",
    "plan_min": 12.0,
-   "symulacja_min": 9.9,
-   "maks_spoznienie_min": 0
-  },
-  {
-   "kurs": "L5_LubliniecPK_10_1080",
-   "odjazd": "18:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.4,
+   "symulacja_min": 9.8,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L5_KoszęcinPKP_09_1081",
    "odjazd": "18:01",
-   "plan_min": 54.0,
-   "symulacja_min": 46.1,
-   "maks_spoznienie_min": 0.0
+   "plan_min": 49.0,
+   "symulacja_min": 41.9,
+   "maks_spoznienie_min": 0.1
+  },
+  {
+   "kurs": "L5_LubliniecPK_10_1085",
+   "odjazd": "18:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.4,
+   "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_11_1098",
@@ -1022,13 +1022,13 @@
    "odjazd": "18:33",
    "plan_min": 49.0,
    "symulacja_min": 35.8,
-   "maks_spoznienie_min": 0.0
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L2_Boronów_06_1117",
    "odjazd": "18:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.7,
+   "symulacja_min": 43.9,
    "maks_spoznienie_min": 0
   },
   {
@@ -1053,32 +1053,32 @@
    "maks_spoznienie_min": 0
   },
   {
-   "kurs": "L5_LubliniecPK_11_1140",
-   "odjazd": "19:00",
-   "plan_min": 54.0,
-   "symulacja_min": 52.5,
-   "maks_spoznienie_min": 0
-  },
-  {
    "kurs": "L5_KoszęcinPKP_10_1141",
    "odjazd": "19:01",
-   "plan_min": 54.0,
-   "symulacja_min": 45.8,
+   "plan_min": 49.0,
+   "symulacja_min": 42.3,
+   "maks_spoznienie_min": 0.0
+  },
+  {
+   "kurs": "L5_LubliniecPK_11_1145",
+   "odjazd": "19:05",
+   "plan_min": 49.0,
+   "symulacja_min": 47.3,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L4_KoszęcinRyn_12_1158",
    "odjazd": "19:18",
    "plan_min": 28.0,
-   "symulacja_min": 26.8,
+   "symulacja_min": 26.9,
    "maks_spoznienie_min": 0
   },
   {
    "kurs": "L2_KaletyPKP_07_1162",
    "odjazd": "19:22",
    "plan_min": 53.0,
-   "symulacja_min": 49.4,
-   "maks_spoznienie_min": 0.2
+   "symulacja_min": 49.5,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L3_LisówPKP_09_1168",
@@ -1091,7 +1091,7 @@
    "kurs": "L1_LubliniecPK_16_1173",
    "odjazd": "19:33",
    "plan_min": 49.0,
-   "symulacja_min": 45.8,
+   "symulacja_min": 45.9,
    "maks_spoznienie_min": 0
   },
   {
@@ -1118,9 +1118,9 @@
   {
    "kurs": "L5_KoszęcinPKP_11_1201",
    "odjazd": "20:01",
-   "plan_min": 54.0,
-   "symulacja_min": 47.0,
-   "maks_spoznienie_min": 0.0
+   "plan_min": 49.0,
+   "symulacja_min": 41.8,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_KoszęcinRyn_13_1218",
@@ -1147,7 +1147,7 @@
    "kurs": "L2_Boronów_07_1237",
    "odjazd": "20:37",
    "plan_min": 53.0,
-   "symulacja_min": 43.8,
+   "symulacja_min": 43.7,
    "maks_spoznienie_min": 0
   },
   {
@@ -1175,7 +1175,7 @@
    "kurs": "L4_KoszęcinRyn_14_1278",
    "odjazd": "21:18",
    "plan_min": 28.0,
-   "symulacja_min": 27.0,
+   "symulacja_min": 27.1,
    "maks_spoznienie_min": 0
   },
   {
@@ -1196,8 +1196,8 @@
    "kurs": "L1_Piasek_19_1293",
    "odjazd": "21:33",
    "plan_min": 49.0,
-   "symulacja_min": 38.9,
-   "maks_spoznienie_min": 0.2
+   "symulacja_min": 38.8,
+   "maks_spoznienie_min": 0.1
   },
   {
    "kurs": "L4_Łazy_15_1309",
@@ -1217,7 +1217,7 @@
    "kurs": "L1_LubliniecPK_19_1353",
    "odjazd": "22:33",
    "plan_min": 49.0,
-   "symulacja_min": 45.3,
+   "symulacja_min": 45.4,
    "maks_spoznienie_min": 0
   }
  ],
@@ -1226,13 +1226,6 @@
   "spoznione": []
  },
  "odcinki": [
-  {
-   "z": "Rusinowice PKP",
-   "do": "Rusinowice Straż",
-   "rozklad": 1.5,
-   "najdluzsza_jazda": 3.7,
-   "zapas": -2.2
-  },
   {
    "z": "Sadów Kopce",
    "do": "Lubliniec Powstańców Śląskich",
@@ -1244,7 +1237,14 @@
    "z": "Lubliniec Powstańców Śląskich",
    "do": "Sadów Kopce",
    "rozklad": 2.7,
-   "najdluzsza_jazda": 4.1,
+   "najdluzsza_jazda": 4.2,
+   "zapas": -1.5
+  },
+  {
+   "z": "Rusinowice PKP",
+   "do": "Rusinowice Straż",
+   "rozklad": 1.5,
+   "najdluzsza_jazda": 2.9,
    "zapas": -1.5
   },
   {
@@ -1269,6 +1269,13 @@
    "zapas": -0.4
   },
   {
+   "z": "Strzebiń Szkoła",
+   "do": "Strzebiń Centrum",
+   "rozklad": 1.0,
+   "najdluzsza_jazda": 1.4,
+   "zapas": -0.4
+  },
+  {
    "z": "Łazy",
    "do": "Stary Strzebiń",
    "rozklad": 3.0,
@@ -1283,6 +1290,13 @@
    "zapas": -0.2
   },
   {
+   "z": "Strzebiń Centrum",
+   "do": "Strzebiń Szkoła",
+   "rozklad": 1.0,
+   "najdluzsza_jazda": 1.2,
+   "zapas": -0.2
+  },
+  {
    "z": "Koszęcin Święta Trójca",
    "do": "Koszęcin Ligonia",
    "rozklad": 2.0,
@@ -1293,22 +1307,8 @@
    "z": "Boronów",
    "do": "Boronów PKP",
    "rozklad": 2.0,
-   "najdluzsza_jazda": 2.1,
-   "zapas": -0.1
-  },
-  {
-   "z": "Strzebiń Centrum",
-   "do": "Strzebiń Szkoła",
-   "rozklad": 1.0,
-   "najdluzsza_jazda": 1.1,
-   "zapas": -0.1
-  },
-  {
-   "z": "Strzebiń Szkoła",
-   "do": "Strzebiń Centrum",
-   "rozklad": 1.0,
-   "najdluzsza_jazda": 1.0,
-   "zapas": -0.0
+   "najdluzsza_jazda": 2.0,
+   "zapas": 0.0
   },
   {
    "z": "Strzebiń Centrum",
@@ -1318,8 +1318,8 @@
    "zapas": 0.1
   },
   {
-   "z": "Koszęcin Ligonia",
-   "do": "Koszęcin Rynek",
+   "z": "Koszęcin Rynek",
+   "do": "Koszęcin Szkoła",
    "rozklad": 1.0,
    "najdluzsza_jazda": 0.9,
    "zapas": 0.1
@@ -1332,31 +1332,24 @@
    "zapas": 0.1
   },
   {
-   "z": "Koszęcin Rynek",
-   "do": "Koszęcin Szkoła",
-   "rozklad": 1.0,
-   "najdluzsza_jazda": 0.9,
-   "zapas": 0.1
-  },
-  {
-   "z": "Sadów Przedszkole",
-   "do": "Sadów Szkoła",
-   "rozklad": 1.0,
-   "najdluzsza_jazda": 0.9,
-   "zapas": 0.1
-  },
-  {
    "z": "Sadów Szkoła",
    "do": "Sadów Przedszkole",
    "rozklad": 1.0,
-   "najdluzsza_jazda": 0.9,
-   "zapas": 0.1
+   "najdluzsza_jazda": 0.8,
+   "zapas": 0.2
   },
   {
    "z": "Koszęcin Święta Trójca",
    "do": "Koszęcin PKP",
    "rozklad": 1.3,
    "najdluzsza_jazda": 1.1,
+   "zapas": 0.2
+  },
+  {
+   "z": "Sadów Przedszkole",
+   "do": "Sadów Szkoła",
+   "rozklad": 1.0,
+   "najdluzsza_jazda": 0.8,
    "zapas": 0.2
   },
   {
@@ -1367,6 +1360,13 @@
    "zapas": 0.2
   },
   {
+   "z": "Koszęcin Ligonia",
+   "do": "Koszęcin Rynek",
+   "rozklad": 1.0,
+   "najdluzsza_jazda": 0.8,
+   "zapas": 0.2
+  },
+  {
    "z": "Bukowiec",
    "do": "Bukowiec Katowicka",
    "rozklad": 1.0,
@@ -1374,10 +1374,10 @@
    "zapas": 0.2
   },
   {
-   "z": "Wierzbie",
-   "do": "Sadów Skrzyżowanie",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 1.7,
+   "z": "Płaszczymąka",
+   "do": "Psary Główna",
+   "rozklad": 3.0,
+   "najdluzsza_jazda": 2.7,
    "zapas": 0.3
   },
   {
@@ -1395,10 +1395,10 @@
    "zapas": 0.3
   },
   {
-   "z": "Płaszczymąka",
-   "do": "Psary Główna",
-   "rozklad": 3.0,
-   "najdluzsza_jazda": 2.6,
+   "z": "Wierzbie",
+   "do": "Sadów Skrzyżowanie",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 1.6,
    "zapas": 0.4
   },
   {
@@ -1423,6 +1423,13 @@
    "zapas": 0.5
   },
   {
+   "z": "Sadów Szkoła",
+   "do": "Sadów Skrzyżowanie",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 1.4,
+   "zapas": 0.6
+  },
+  {
    "z": "Bukowiec Katowicka",
    "do": "Strzebiń Poprzeczna",
    "rozklad": 2.0,
@@ -1437,15 +1444,15 @@
    "zapas": 0.6
   },
   {
-   "z": "Koszęcin Lubliniecka",
-   "do": "Koszęcin Rynek",
+   "z": "Strzebiń Poprzeczna",
+   "do": "Bukowiec Katowicka",
    "rozklad": 2.0,
    "najdluzsza_jazda": 1.4,
    "zapas": 0.6
   },
   {
-   "z": "Strzebiń Poprzeczna",
-   "do": "Bukowiec Katowicka",
+   "z": "Koszęcin Lubliniecka",
+   "do": "Koszęcin Rynek",
    "rozklad": 2.0,
    "najdluzsza_jazda": 1.4,
    "zapas": 0.6
@@ -1458,32 +1465,11 @@
    "zapas": 0.6
   },
   {
-   "z": "Sadów Szkoła",
-   "do": "Sadów Skrzyżowanie",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 1.4,
-   "zapas": 0.6
-  },
-  {
-   "z": "Piasek",
-   "do": "Płaszczymąka",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 1.3,
-   "zapas": 0.7
-  },
-  {
    "z": "Piłka",
    "do": "Rusinowice Straż",
    "rozklad": 3.5,
    "najdluzsza_jazda": 2.8,
-   "zapas": 0.7
-  },
-  {
-   "z": "Cieszowa",
-   "do": "Cieszowa Północ",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 1.3,
-   "zapas": 0.7
+   "zapas": 0.6
   },
   {
    "z": "Rusinowice PKP",
@@ -1493,10 +1479,38 @@
    "zapas": 0.7
   },
   {
+   "z": "Piasek",
+   "do": "Płaszczymąka",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 1.3,
+   "zapas": 0.7
+  },
+  {
+   "z": "Sadów Skrzyżowanie",
+   "do": "Rusinowice PKP",
+   "rozklad": 4.0,
+   "najdluzsza_jazda": 3.3,
+   "zapas": 0.7
+  },
+  {
+   "z": "Rusinowice Straż",
+   "do": "Piłka",
+   "rozklad": 3.5,
+   "najdluzsza_jazda": 2.8,
+   "zapas": 0.7
+  },
+  {
    "z": "Bukowiec",
    "do": "Strzebiń Poprzeczna",
    "rozklad": 3.0,
    "najdluzsza_jazda": 2.2,
+   "zapas": 0.8
+  },
+  {
+   "z": "Cieszowa",
+   "do": "Cieszowa Północ",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 1.2,
    "zapas": 0.8
   },
   {
@@ -1514,24 +1528,24 @@
    "zapas": 0.8
   },
   {
-   "z": "Sadów Skrzyżowanie",
-   "do": "Rusinowice PKP",
+   "z": "Rzyce",
+   "do": "Koszęcin Rynek",
    "rozklad": 4.0,
    "najdluzsza_jazda": 3.2,
-   "zapas": 0.8
-  },
-  {
-   "z": "Rusinowice Straż",
-   "do": "Piłka",
-   "rozklad": 3.5,
-   "najdluzsza_jazda": 2.8,
    "zapas": 0.8
   },
   {
    "z": "Cieszowa",
    "do": "Rzyce",
    "rozklad": 3.0,
-   "najdluzsza_jazda": 2.1,
+   "najdluzsza_jazda": 2.2,
+   "zapas": 0.8
+  },
+  {
+   "z": "Brusiek Kościelna",
+   "do": "Brusiek",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 1.1,
    "zapas": 0.9
   },
   {
@@ -1542,22 +1556,15 @@
    "zapas": 0.9
   },
   {
-   "z": "Brusiek Kościelna",
-   "do": "Brusiek",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 1.1,
-   "zapas": 0.9
-  },
-  {
-   "z": "Rzyce",
-   "do": "Koszęcin Rynek",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 3.1,
-   "zapas": 0.9
-  },
-  {
    "z": "Strzebiń Poprzeczna",
    "do": "Strzebiń Centrum",
+   "rozklad": 3.0,
+   "najdluzsza_jazda": 2.1,
+   "zapas": 0.9
+  },
+  {
+   "z": "Wierzbie Las",
+   "do": "Wierzbie",
    "rozklad": 3.0,
    "najdluzsza_jazda": 2.0,
    "zapas": 1.0
@@ -1584,22 +1591,22 @@
    "zapas": 1.0
   },
   {
-   "z": "Wierzbie Las",
-   "do": "Wierzbie",
-   "rozklad": 3.0,
-   "najdluzsza_jazda": 2.0,
-   "zapas": 1.0
-  },
-  {
    "z": "Koszęcin Święta Trójca",
    "do": "Koszęcin Szkoła",
    "rozklad": 2.6,
-   "najdluzsza_jazda": 1.5,
+   "najdluzsza_jazda": 1.6,
    "zapas": 1.0
   },
   {
    "z": "Rzyce Irki",
    "do": "Koszęcin Lubliniecka",
+   "rozklad": 3.0,
+   "najdluzsza_jazda": 1.9,
+   "zapas": 1.1
+  },
+  {
+   "z": "Koszęcin Lubliniecka",
+   "do": "Rzyce Irki",
    "rozklad": 3.0,
    "najdluzsza_jazda": 1.9,
    "zapas": 1.1
@@ -1633,31 +1640,17 @@
    "zapas": 1.1
   },
   {
+   "z": "Wierzbie",
+   "do": "Rusinowice PKP",
+   "rozklad": 6.0,
+   "najdluzsza_jazda": 4.8,
+   "zapas": 1.2
+  },
+  {
    "z": "Cieszowa Północ",
    "do": "Hadra",
    "rozklad": 3.0,
    "najdluzsza_jazda": 1.8,
-   "zapas": 1.2
-  },
-  {
-   "z": "Hadra",
-   "do": "Cieszowa Północ",
-   "rozklad": 3.0,
-   "najdluzsza_jazda": 1.8,
-   "zapas": 1.2
-  },
-  {
-   "z": "Psary Główna",
-   "do": "Piasek",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 2.8,
-   "zapas": 1.2
-  },
-  {
-   "z": "Bukowiec",
-   "do": "Piasek",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 2.8,
    "zapas": 1.2
   },
   {
@@ -1668,6 +1661,41 @@
    "zapas": 1.2
   },
   {
+   "z": "Rusinowice PKP",
+   "do": "Wierzbie",
+   "rozklad": 6.0,
+   "najdluzsza_jazda": 4.8,
+   "zapas": 1.2
+  },
+  {
+   "z": "Bukowiec",
+   "do": "Psary Główna",
+   "rozklad": 5.0,
+   "najdluzsza_jazda": 3.8,
+   "zapas": 1.2
+  },
+  {
+   "z": "Hadra",
+   "do": "Cieszowa Północ",
+   "rozklad": 3.0,
+   "najdluzsza_jazda": 1.8,
+   "zapas": 1.2
+  },
+  {
+   "z": "Bukowiec",
+   "do": "Piasek",
+   "rozklad": 4.0,
+   "najdluzsza_jazda": 2.8,
+   "zapas": 1.2
+  },
+  {
+   "z": "Bukowiec Katowicka",
+   "do": "Bukowiec",
+   "rozklad": 2.0,
+   "najdluzsza_jazda": 0.8,
+   "zapas": 1.2
+  },
+  {
    "z": "Koszęcin Ligonia",
    "do": "Prądy",
    "rozklad": 4.0,
@@ -1675,10 +1703,10 @@
    "zapas": 1.3
   },
   {
-   "z": "Bukowiec Katowicka",
-   "do": "Bukowiec",
-   "rozklad": 2.0,
-   "najdluzsza_jazda": 0.7,
+   "z": "Sadów Kopce",
+   "do": "Sadów Przedszkole",
+   "rozklad": 3.0,
+   "najdluzsza_jazda": 1.7,
    "zapas": 1.3
   },
   {
@@ -1689,32 +1717,11 @@
    "zapas": 1.3
   },
   {
-   "z": "Bukowiec",
-   "do": "Psary Główna",
-   "rozklad": 5.0,
-   "najdluzsza_jazda": 3.6,
-   "zapas": 1.4
-  },
-  {
    "z": "Sadów Przedszkole",
    "do": "Sadów Kopce",
    "rozklad": 3.0,
    "najdluzsza_jazda": 1.6,
    "zapas": 1.4
-  },
-  {
-   "z": "Sadów Kopce",
-   "do": "Sadów Przedszkole",
-   "rozklad": 3.0,
-   "najdluzsza_jazda": 1.6,
-   "zapas": 1.4
-  },
-  {
-   "z": "Wierzbie",
-   "do": "Rusinowice PKP",
-   "rozklad": 6.0,
-   "najdluzsza_jazda": 4.5,
-   "zapas": 1.5
   },
   {
    "z": "Koszęcin Szkoła",
@@ -1726,6 +1733,13 @@
   {
    "z": "Mochała",
    "do": "Chwostek",
+   "rozklad": 4.0,
+   "najdluzsza_jazda": 2.5,
+   "zapas": 1.5
+  },
+  {
+   "z": "Psary Główna",
+   "do": "Piasek",
    "rozklad": 4.0,
    "najdluzsza_jazda": 2.5,
    "zapas": 1.5
@@ -1745,13 +1759,6 @@
    "zapas": 1.5
   },
   {
-   "z": "Rusinowice PKP",
-   "do": "Wierzbie",
-   "rozklad": 6.0,
-   "najdluzsza_jazda": 4.5,
-   "zapas": 1.5
-  },
-  {
    "z": "Strzebiń Ligonia",
    "do": "Prądy",
    "rozklad": 3.0,
@@ -1766,13 +1773,6 @@
    "zapas": 1.6
   },
   {
-   "z": "Kalety Drutarnia",
-   "do": "Brusiek Kościelna",
-   "rozklad": 6.0,
-   "najdluzsza_jazda": 4.4,
-   "zapas": 1.6
-  },
-  {
    "z": "Brusiek Kościelna",
    "do": "Kalety Drutarnia",
    "rozklad": 6.0,
@@ -1780,32 +1780,11 @@
    "zapas": 1.7
   },
   {
-   "z": "Rzyce Irki",
-   "do": "Wierzbie",
-   "rozklad": 5.0,
-   "najdluzsza_jazda": 3.1,
-   "zapas": 1.9
-  },
-  {
-   "z": "Strzebiń Poprzeczna",
-   "do": "Bukowiec",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 2.1,
-   "zapas": 1.9
-  },
-  {
-   "z": "Psary Główna",
-   "do": "Bukowiec",
-   "rozklad": 7.0,
-   "najdluzsza_jazda": 5.1,
-   "zapas": 1.9
-  },
-  {
-   "z": "Cieszowa",
-   "do": "Hadra",
-   "rozklad": 5.0,
-   "najdluzsza_jazda": 3.0,
-   "zapas": 2.0
+   "z": "Kalety Drutarnia",
+   "do": "Brusiek Kościelna",
+   "rozklad": 6.0,
+   "najdluzsza_jazda": 4.3,
+   "zapas": 1.7
   },
   {
    "z": "Piasek",
@@ -1815,18 +1794,39 @@
    "zapas": 2.0
   },
   {
-   "z": "Koszęcin Rynek",
-   "do": "Koszęcin Lubliniecka",
+   "z": "Strzebiń Poprzeczna",
+   "do": "Bukowiec",
    "rozklad": 4.0,
-   "najdluzsza_jazda": 1.9,
-   "zapas": 2.1
+   "najdluzsza_jazda": 2.0,
+   "zapas": 2.0
+  },
+  {
+   "z": "Cieszowa",
+   "do": "Hadra",
+   "rozklad": 5.0,
+   "najdluzsza_jazda": 3.0,
+   "zapas": 2.0
+  },
+  {
+   "z": "Psary Główna",
+   "do": "Bukowiec",
+   "rozklad": 7.0,
+   "najdluzsza_jazda": 5.0,
+   "zapas": 2.0
   },
   {
    "z": "Hadra",
    "do": "Cieszowa",
    "rozklad": 5.0,
-   "najdluzsza_jazda": 2.8,
-   "zapas": 2.2
+   "najdluzsza_jazda": 2.9,
+   "zapas": 2.1
+  },
+  {
+   "z": "Koszęcin Rynek",
+   "do": "Koszęcin Lubliniecka",
+   "rozklad": 4.0,
+   "najdluzsza_jazda": 1.9,
+   "zapas": 2.1
   },
   {
    "z": "Hadra",
@@ -1847,7 +1847,7 @@
    "do": "Koszęcin Rynek",
    "rozklad": 3.0,
    "najdluzsza_jazda": 0.8,
-   "zapas": 2.2
+   "zapas": 2.3
   },
   {
    "z": "Koszęcin Rynek",
@@ -1857,11 +1857,25 @@
    "zapas": 2.3
   },
   {
-   "z": "Wierzbie",
-   "do": "Rzyce Irki",
-   "rozklad": 5.5,
-   "najdluzsza_jazda": 3.1,
-   "zapas": 2.4
+   "z": "Koszęcin Ligonia",
+   "do": "Strzebiń Ligonia",
+   "rozklad": 7.0,
+   "najdluzsza_jazda": 4.5,
+   "zapas": 2.5
+  },
+  {
+   "z": "Lubliniec PKP",
+   "do": "Lubliniec Powstańców Śląskich",
+   "rozklad": 5.0,
+   "najdluzsza_jazda": 2.5,
+   "zapas": 2.5
+  },
+  {
+   "z": "Lubliniec Powstańców Śląskich",
+   "do": "Lubliniec PKP",
+   "rozklad": 5.0,
+   "najdluzsza_jazda": 2.5,
+   "zapas": 2.5
   },
   {
    "z": "Kalety 1 Maja",
@@ -1871,20 +1885,6 @@
    "zapas": 2.5
   },
   {
-   "z": "Rzyce Centrum",
-   "do": "Koszęcin Lubliniecka",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 1.5,
-   "zapas": 2.5
-  },
-  {
-   "z": "Koszęcin Lubliniecka",
-   "do": "Rzyce Centrum",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 1.4,
-   "zapas": 2.6
-  },
-  {
    "z": "Kalety Drutarnia",
    "do": "Kalety 1 Maja",
    "rozklad": 4.0,
@@ -1892,31 +1892,24 @@
    "zapas": 2.6
   },
   {
-   "z": "Lubliniec PKP",
-   "do": "Lubliniec Powstańców Śląskich",
-   "rozklad": 5.3,
-   "najdluzsza_jazda": 2.6,
-   "zapas": 2.7
-  },
-  {
-   "z": "Koszęcin Ligonia",
-   "do": "Strzebiń Ligonia",
-   "rozklad": 7.0,
-   "najdluzsza_jazda": 4.3,
-   "zapas": 2.7
-  },
-  {
    "z": "Strzebiń Ligonia",
    "do": "Koszęcin Ligonia",
    "rozklad": 7.0,
-   "najdluzsza_jazda": 4.1,
+   "najdluzsza_jazda": 4.2,
+   "zapas": 2.8
+  },
+  {
+   "z": "Rzyce Irki",
+   "do": "Wierzbie",
+   "rozklad": 6.0,
+   "najdluzsza_jazda": 3.1,
    "zapas": 2.9
   },
   {
-   "z": "Lubliniec Powstańców Śląskich",
-   "do": "Lubliniec PKP",
-   "rozklad": 5.4,
-   "najdluzsza_jazda": 2.5,
+   "z": "Wierzbie",
+   "do": "Rzyce Irki",
+   "rozklad": 6.0,
+   "najdluzsza_jazda": 3.1,
    "zapas": 2.9
   },
   {
@@ -1934,53 +1927,32 @@
    "zapas": 3.0
   },
   {
-   "z": "Rzyce Centrum",
-   "do": "Rzyce Irki",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 0.7,
-   "zapas": 3.3
-  },
-  {
-   "z": "Rzyce Irki",
-   "do": "Rzyce Centrum",
-   "rozklad": 4.0,
-   "najdluzsza_jazda": 0.7,
-   "zapas": 3.3
-  },
-  {
    "z": "Koszęcin PKP",
    "do": "Brusiek",
    "rozklad": 9.0,
-   "najdluzsza_jazda": 5.5,
-   "zapas": 3.5
+   "najdluzsza_jazda": 5.7,
+   "zapas": 3.3
   },
   {
    "z": "Brusiek",
    "do": "Koszęcin PKP",
    "rozklad": 9.0,
-   "najdluzsza_jazda": 5.4,
-   "zapas": 3.6
-  },
-  {
-   "z": "Wierzbie",
-   "do": "Koszęcin Lubliniecka",
-   "rozklad": 9.0,
-   "najdluzsza_jazda": 5.0,
-   "zapas": 4.0
+   "najdluzsza_jazda": 5.5,
+   "zapas": 3.5
   },
   {
    "z": "Koszęcin Lubliniecka",
    "do": "Wierzbie",
    "rozklad": 9.0,
-   "najdluzsza_jazda": 4.9,
-   "zapas": 4.1
+   "najdluzsza_jazda": 5.2,
+   "zapas": 3.8
   },
   {
-   "z": "Rzyce Centrum",
-   "do": "Wierzbie Las",
-   "rozklad": 6.0,
-   "najdluzsza_jazda": 1.8,
-   "zapas": 4.2
+   "z": "Wierzbie",
+   "do": "Koszęcin Lubliniecka",
+   "rozklad": 9.0,
+   "najdluzsza_jazda": 5.2,
+   "zapas": 3.8
   },
   {
    "z": "Koszęcin Szkoła",
@@ -1990,25 +1962,11 @@
    "zapas": 5.1
   },
   {
-   "z": "Rzyce Centrum",
-   "do": "Wierzbie",
-   "rozklad": 9.0,
-   "najdluzsza_jazda": 3.7,
-   "zapas": 5.3
-  },
-  {
-   "z": "Wierzbie",
-   "do": "Rzyce Centrum",
-   "rozklad": 9.0,
-   "najdluzsza_jazda": 3.6,
-   "zapas": 5.4
-  },
-  {
    "z": "Boronów PKP",
    "do": "Koszęcin Rynek",
    "rozklad": 24.0,
-   "najdluzsza_jazda": 8.0,
-   "zapas": 16.0
+   "najdluzsza_jazda": 7.9,
+   "zapas": 16.1
   }
  ]
 }
