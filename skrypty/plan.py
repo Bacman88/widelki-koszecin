@@ -187,6 +187,18 @@ for name, v in tt['2']['wd'].items():
     if v['stops'][0] == 'Kalety PKP' and v['stops'][-1] == 'Boronów':
         for tr in v['trips']:
             if tr[0][0] == 5*60+22: tr[0] = [x - 32 for x in tr[0]]
+# 30.11.2026: na 6:00 do Lublińca także z Łaz i z Piłki – po jednym wczesnym krótkim kursie busem, który i tak zaczyna tam pracę:
+# linia 4: Łazy 5:00 → Strzebiń Centrum 5:07 (linia 1 o 5:14, Lubliniec 5:52) i z powrotem 5:10 → Łazy 5:17, potem 5:34 jak dotąd;
+# linia 5: Rusinowice PKP 5:24 → Piłka 5:29 → Sadów → Lubliniec 5:52, potem szczytowy bus linii 5 rusza o 6:00 jak dotąd.
+_v = tt['4']['wd']['Łazy → Koszęcin Rynek']; _st = _v['stops']; _b = _v['trips'][0][0]; _c = _st.index('Strzebiń Centrum')
+tt['4']['wd']['Łazy → Strzebiń Centrum'] = {**{k: x for k, x in _v.items() if k not in ('stops', 'trips')}, 'stops': _st[:_c + 1],
+    'trips': [[[x - _b[0] + 5*60 for x in _b[:_c + 1]], False]]}
+_v = tt['4']['wd']['Koszęcin Rynek → Łazy']; _st = _v['stops']; _b = _v['trips'][0][0]; _c = _st.index('Strzebiń Centrum')
+tt['4']['wd']['Strzebiń Centrum → Łazy'] = {**{k: x for k, x in _v.items() if k not in ('stops', 'trips')}, 'stops': _st[_c:],
+    'trips': [[[x - _b[_c] + 5*60 + 10 for x in _b[_c:]], False]]}
+_v = tt['5']['wd']['Koszęcin PKP → Lubliniec PKP']; _st = _v['stops']; _b = _v['trips'][0][0]; _c = _st.index('Rusinowice PKP')
+tt['5']['wd']['Rusinowice PKP → Lubliniec PKP'] = {**{k: x for k, x in _v.items() if k not in ('stops', 'trips')}, 'stops': _st[_c:],
+    'trips': [[[x - _b[-1] + 5*60 + 52 for x in _b[_c:]], False]]}
 # 26.11.2026: linia 1 w dni nauki przez Psary (przystanek Psary Główna przy ul. Głównej, ok. 650 m do szkoły):
 # Płaszczymąka – DW905 Poznańska – Psary Główna – Powstańców – Strażacka – Piasek (+2,5 km, +5 min).
 # Rano kursy do Piasku (Psary ok. 7:23 i 8:23), po południu z Piasku 5 min wcześniej (Psary ok. 14:32 i 15:32).
