@@ -106,7 +106,7 @@
 ]
 },
 "zrodlo": "GTFS polish_trains (mkuran.pl), dane PKP PLK",
-"pobrano": "2026-11-30",
+"pobrano": "2026-12-07",
 "dni": {
 "wd": "20261214",
 "sat": "20261219",
@@ -1679,7 +1679,7 @@
 "nr": "36106/7 Szczeliniec (P80)",
 "kier": "Jelenia Góra",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -2569,13 +2569,13 @@
 "cele": [
 [
 "Chorzów Batory",
-617,
-618
+619,
+620
 ],
 [
 "Katowice",
-625,
-625
+626,
+626
 ]
 ]
 },
@@ -2996,7 +2996,7 @@
 "nr": "63102/3 Sudety (P80)",
 "kier": "Kraków Główny",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -3823,25 +3823,6 @@
 ]
 },
 {
-"nr": "40962",
-"kier": "Dąbrowa Górnicza Ząbkowice",
-"przewoznik": "Koleje Śląskie",
-"linia": "S1",
-"p": [],
-"cele": [
-[
-"Chorzów Batory",
-809,
-810
-],
-[
-"Katowice",
-817,
-820
-]
-]
-},
-{
 "nr": "40617",
 "kier": "Gliwice",
 "przewoznik": "Koleje Śląskie",
@@ -3857,6 +3838,25 @@
 "Chorzów Batory",
 818,
 819
+]
+]
+},
+{
+"nr": "40962",
+"kier": "Dąbrowa Górnicza Ząbkowice",
+"przewoznik": "Koleje Śląskie",
+"linia": "S1",
+"p": [],
+"cele": [
+[
+"Chorzów Batory",
+811,
+812
+],
+[
+"Katowice",
+818,
+820
 ]
 ]
 },
@@ -3894,12 +3894,12 @@
 "cele": [
 [
 "Chorzów Batory",
-821,
-822
+819,
+820
 ],
 [
 "Katowice",
-829,
+827,
 832
 ]
 ]
@@ -4175,12 +4175,12 @@
 "cele": [
 [
 "Chorzów Batory",
-872,
-873
+871,
+872
 ],
 [
 "Katowice",
-880,
+879,
 882
 ]
 ]
@@ -5371,8 +5371,8 @@
 "cele": [
 [
 "Chorzów Batory",
-1041,
-1043
+1043,
+1044
 ],
 [
 "Katowice",
@@ -7065,6 +7065,25 @@
 "Katowice",
 1361,
 1361
+]
+]
+},
+{
+"nr": "54124/5 Skarbek (P16)",
+"kier": "Racibórz",
+"przewoznik": "PKP Intercity",
+"linia": "IC",
+"p": [],
+"cele": [
+[
+"Katowice",
+1294,
+1298
+],
+[
+"Chorzów Batory",
+1303,
+1304
 ]
 ]
 },
@@ -9176,7 +9195,7 @@
 "nr": "36106/7 Szczeliniec (P80)",
 "kier": "Jelenia Góra",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -10101,13 +10120,13 @@
 "cele": [
 [
 "Chorzów Batory",
-617,
-618
+619,
+620
 ],
 [
 "Katowice",
-625,
-625
+626,
+626
 ]
 ]
 },
@@ -10528,7 +10547,7 @@
 "nr": "63102/3 Sudety (P80)",
 "kier": "Kraków Główny",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -11355,25 +11374,6 @@
 ]
 },
 {
-"nr": "40962",
-"kier": "Dąbrowa Górnicza Ząbkowice",
-"przewoznik": "Koleje Śląskie",
-"linia": "S1",
-"p": [],
-"cele": [
-[
-"Chorzów Batory",
-809,
-810
-],
-[
-"Katowice",
-817,
-820
-]
-]
-},
-{
 "nr": "40617",
 "kier": "Gliwice",
 "przewoznik": "Koleje Śląskie",
@@ -11389,6 +11389,25 @@
 "Chorzów Batory",
 818,
 819
+]
+]
+},
+{
+"nr": "40962",
+"kier": "Dąbrowa Górnicza Ząbkowice",
+"przewoznik": "Koleje Śląskie",
+"linia": "S1",
+"p": [],
+"cele": [
+[
+"Chorzów Batory",
+811,
+812
+],
+[
+"Katowice",
+818,
+820
 ]
 ]
 },
@@ -11426,12 +11445,12 @@
 "cele": [
 [
 "Chorzów Batory",
-821,
-822
+819,
+820
 ],
 [
 "Katowice",
-829,
+827,
 832
 ]
 ]
@@ -11707,12 +11726,12 @@
 "cele": [
 [
 "Chorzów Batory",
-872,
-873
+871,
+872
 ],
 [
 "Katowice",
-880,
+879,
 882
 ]
 ]
@@ -12938,8 +12957,8 @@
 "cele": [
 [
 "Chorzów Batory",
-1041,
-1043
+1043,
+1044
 ],
 [
 "Katowice",
@@ -14632,6 +14651,25 @@
 "Katowice",
 1361,
 1361
+]
+]
+},
+{
+"nr": "54124/5 Skarbek (P16)",
+"kier": "Racibórz",
+"przewoznik": "PKP Intercity",
+"linia": "IC",
+"p": [],
+"cele": [
+[
+"Katowice",
+1294,
+1298
+],
+[
+"Chorzów Batory",
+1303,
+1304
 ]
 ]
 },
@@ -16924,7 +16962,7 @@
 "nr": "36106/7 Szczeliniec (P80)",
 "kier": "Jelenia Góra",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -18331,7 +18369,7 @@
 "nr": "63102/3 Sudety (P80)",
 "kier": "Kraków Główny",
 "przewoznik": "PKP Intercity",
-"linia": "IC",
+"linia": "TLK",
 "p": [],
 "cele": [
 [
@@ -19279,12 +19317,12 @@
 "cele": [
 [
 "Chorzów Batory",
-821,
-822
+819,
+820
 ],
 [
 "Katowice",
-829,
+827,
 832
 ]
 ]
@@ -19550,12 +19588,12 @@
 "cele": [
 [
 "Chorzów Batory",
-872,
-873
+871,
+872
 ],
 [
 "Katowice",
-880,
+879,
 882
 ]
 ]
@@ -22690,6 +22728,25 @@
 "Katowice",
 1368,
 1368
+]
+]
+},
+{
+"nr": "54124/5 Skarbek (P16)",
+"kier": "Racibórz",
+"przewoznik": "PKP Intercity",
+"linia": "IC",
+"p": [],
+"cele": [
+[
+"Katowice",
+1294,
+1298
+],
+[
+"Chorzów Batory",
+1303,
+1304
 ]
 ]
 },
