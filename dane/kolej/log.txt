@@ -1,6 +1,6 @@
 cele: ['Bytom', 'Chorzów Batory', 'Częstochowa', 'Częstochowa Stradom', 'Fosowskie', 'Gliwice', 'Herby Nowe', 'Herby Stare', 'Katowice', 'Kluczbork', 'Kłobuck', 'Miasteczko Śląskie', 'Olesno Śląskie', 'Opole Główne', 'Strzelce Opolskie', 'Tarnowskie Góry', 'Wieluń Dąbrowa', 'Zawadzkie']
 stacje: ['Boronów', 'Kalety', 'Kochanowice', 'Koszęcin', 'Lisów', 'Lubliniec', 'Rusinowice', 'Strzebiń'] 34 id
-zakres dat w GTFS: 20261205 … 20270106
+zakres dat w GTFS: 20261211 … 20270112
 wd 20261214 247 pociągów
 sat 20261219 236 pociągów
 sun 20261220 238 pociągów
